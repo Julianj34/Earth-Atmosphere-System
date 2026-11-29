@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-29T17:00:54.013305Z",
+  "timestamp": "2026-11-29T21:51:11.461277Z",
   "engine_version": "1.0",
   "layer": 8,
-  "n_snapshots": 671,
-  "n_pairs": 83,
+  "n_snapshots": 672,
+  "n_pairs": 84,
   "state_profile": {
     "seasonal_transition_state": {
-      "count": 648,
+      "count": 649,
       "pct": 96.6
     },
     "geomagnetic_disturbance_state": {
@@ -28,7 +28,7 @@
   },
   "layer_stats": {
     "L0_external_drivers": {
-      "mean": 0.1928,
+      "mean": 0.1927,
       "std": 0.0613,
       "min": 0.0797,
       "max": 0.5122,
@@ -42,21 +42,21 @@
       "range": 0.4827
     },
     "L2_surface_zone": {
-      "mean": 0.6326,
+      "mean": 0.6328,
       "std": 0.0823,
       "min": 0.4762,
       "max": 0.8144,
       "range": 0.3382
     },
     "L3_atmosphere": {
-      "mean": 0.1881,
-      "std": 0.0524,
+      "mean": 0.188,
+      "std": 0.0525,
       "min": 0.0685,
       "max": 0.3496,
       "range": 0.2811
     },
     "L4_ionosphere": {
-      "mean": 0.3102,
+      "mean": 0.3101,
       "std": 0.0479,
       "min": 0.1568,
       "max": 0.5002,
@@ -70,7 +70,7 @@
       "range": 0.3534
     },
     "L6_resonance_field": {
-      "mean": 0.2789,
+      "mean": 0.2788,
       "std": 0.0417,
       "min": 0.1943,
       "max": 0.5167,
@@ -908,11 +908,21 @@
         "delta_L6": 0.0138,
         "evening_state": "seasonal_transition_state",
         "evening_L5": 0.3553
+      },
+      {
+        "date": "2026-11-29",
+        "L3_morning": 0.0985,
+        "L3_evening": 0.0865,
+        "delta_L3": -0.012,
+        "delta_L5": 0.0126,
+        "delta_L6": 0.006,
+        "evening_state": "seasonal_transition_state",
+        "evening_L5": 0.3725
       }
     ],
     "threshold": 0.0488,
     "anomal_mean": 0.0611,
-    "seasonal_mean": 0.0177
+    "seasonal_mean": 0.0174
   },
   "combined_activation": {
     "data": [
@@ -1662,6 +1672,15 @@
         "L6_evening": 0.2918,
         "combined": 0.3638,
         "anomalous": false
+      },
+      {
+        "date": "2026-11-29",
+        "delta_L3": -0.012,
+        "dl3_norm": 0.376,
+        "L5_evening": 0.3725,
+        "L6_evening": 0.2568,
+        "combined": 0.3392,
+        "anomalous": false
       }
     ],
     "threshold": 0.42,
@@ -1669,116 +1688,116 @@
     "overlap_dl3": true
   },
   "carnegie_amplitude": {
-    "n_evenings": 83,
-    "L5_evening_mean": 0.3522,
-    "L5_evening_std": 0.0668,
+    "n_evenings": 84,
+    "L5_evening_mean": 0.3525,
+    "L5_evening_std": 0.0664,
     "correlations": {
-      "L3_evening": 0.1843,
-      "L2_evening": 0.0626,
-      "L6_evening": 0.5173,
-      "L0_evening": 0.1896,
-      "delta_L3": 0.2295,
-      "L2_morning": 0.1145
+      "L3_evening": 0.1751,
+      "L2_evening": 0.0668,
+      "L6_evening": 0.5083,
+      "L0_evening": 0.1833,
+      "delta_L3": 0.2245,
+      "L2_morning": 0.1184
     },
     "top_predictor": "L6_evening"
   },
   "l2_l3_paradox": {
-    "pearson": -0.5159,
+    "pearson": -0.5178,
     "l2_trend": 0.00034,
-    "l3_trend": -9e-05,
+    "l3_trend": -0.0001,
     "gap_trend": 0.00044,
-    "gap_mean": 0.4445,
+    "gap_mean": 0.4448,
     "gap_max": 0.727,
     "interpretation": "NEGATIVE Korrelation: L2 (Wochen-Trend) und L3 (Tagesrhythmus) leben auf verschiedenen Zeitskalen."
   },
   "coupling_summary": {
     "L0→L4": {
-      "mean": 0.1844,
-      "std": 0.0493,
+      "mean": 0.1843,
+      "std": 0.0494,
       "min": 0.092,
       "max": 0.372,
-      "volatility": 0.2676
+      "volatility": 0.2678
     },
     "L3→L5": {
-      "mean": 0.3505,
-      "std": 0.1425,
+      "mean": 0.3507,
+      "std": 0.1424,
       "min": 0.091,
       "max": 1.0,
-      "volatility": 0.4064
+      "volatility": 0.4061
     },
     "L3→L6": {
-      "mean": 0.3861,
+      "mean": 0.386,
       "std": 0.0751,
       "min": 0.193,
       "max": 0.774,
       "volatility": 0.1945
     },
     "L4→L6": {
-      "mean": 0.3756,
+      "mean": 0.3755,
       "std": 0.0704,
       "min": 0.195,
       "max": 0.562,
-      "volatility": 0.1874
+      "volatility": 0.1875
     },
     "L5→L6": {
-      "mean": 0.4612,
+      "mean": 0.4615,
       "std": 0.2287,
       "min": 0.093,
       "max": 1.0,
-      "volatility": 0.4959
+      "volatility": 0.4955
     },
     "L0→L5": {
-      "mean": 0.1326,
+      "mean": 0.1325,
       "std": 0.0786,
       "min": 0.044,
       "max": 0.496,
-      "volatility": 0.5929
+      "volatility": 0.5931
     },
     "L2→L3": {
-      "mean": 0.5245,
+      "mean": 0.5246,
       "std": 0.052,
       "min": 0.435,
       "max": 0.656,
-      "volatility": 0.0992
+      "volatility": 0.0991
     }
   },
   "operator_analysis": {
-    "snapshots_with_operators": 653,
-    "total_snapshots": 671,
+    "snapshots_with_operators": 654,
+    "total_snapshots": 672,
     "coverage_pct": 97.3,
     "coverage_regime": "robust",
     "coverage_note": "robuste saisonale/tageszeitliche Analyse möglich",
     "operator_stats": {
       "thermal_operator": {
-        "count": 653,
-        "mean": 0.4836,
+        "count": 654,
+        "mean": 0.4838,
         "std": 0.0636,
         "min": 0.2436,
         "max": 0.622
       },
       "electric_operator": {
-        "count": 653,
-        "mean": 0.3176,
-        "std": 0.0829,
+        "count": 654,
+        "mean": 0.3177,
+        "std": 0.0828,
         "min": 0.1506,
         "max": 0.5432
       },
       "ionization_operator": {
-        "count": 653,
-        "mean": 0.2847,
+        "count": 654,
+        "mean": 0.2846,
         "std": 0.0489,
         "min": 0.1697,
         "max": 0.4631
       },
       "geomagnetic_operator": {
-        "count": 653,
-        "mean": 0.1762,
+        "count": 654,
+        "mean": 0.1761,
         "std": 0.0749,
         "min": 0.0855,
         "max": 0.5622
       },
       "resonance_model_operator": {
-        "count": 653,
+        "count": 654,
         "mean": 0.4366,
         "std": 0.0282,
         "min": 0.3836,
@@ -1786,8 +1805,8 @@
       },
       "tidal_gravity_operator": null,
       "cross_layer_activation_operator": {
-        "count": 653,
-        "mean": 0.2336,
+        "count": 654,
+        "mean": 0.2338,
         "std": 0.0643,
         "min": 0.0965,
         "max": 0.5
@@ -1795,174 +1814,174 @@
     },
     "operator_trends": {
       "thermal_operator": {
-        "current": 0.5775,
-        "previous": 0.5788,
-        "delta": -0.0013,
-        "rolling_1d": 0.5774,
-        "rolling_3d": 0.5759,
+        "current": 0.5699,
+        "previous": 0.5775,
+        "delta": -0.0076,
+        "rolling_1d": 0.5749,
+        "rolling_3d": 0.5751,
         "direction": "stable"
       },
       "electric_operator": {
-        "current": 0.3173,
-        "previous": 0.3354,
-        "delta": -0.0181,
-        "rolling_1d": 0.3454,
-        "rolling_3d": 0.336,
-        "direction": "stable"
+        "current": 0.3583,
+        "previous": 0.3173,
+        "delta": 0.041,
+        "rolling_1d": 0.3453,
+        "rolling_3d": 0.346,
+        "direction": "rising"
       },
       "ionization_operator": {
-        "current": 0.2938,
-        "previous": 0.2719,
-        "delta": 0.0219,
-        "rolling_1d": 0.2833,
-        "rolling_3d": 0.2605,
-        "direction": "stable"
+        "current": 0.2173,
+        "previous": 0.2938,
+        "delta": -0.0765,
+        "rolling_1d": 0.2588,
+        "rolling_3d": 0.2584,
+        "direction": "falling"
       },
       "geomagnetic_operator": {
-        "current": 0.2127,
-        "previous": 0.2367,
-        "delta": -0.024,
-        "rolling_1d": 0.2425,
-        "rolling_3d": 0.2172,
-        "direction": "stable"
+        "current": 0.1099,
+        "previous": 0.2127,
+        "delta": -0.1028,
+        "rolling_1d": 0.1958,
+        "rolling_3d": 0.2168,
+        "direction": "falling"
       },
       "resonance_model_operator": {
-        "current": 0.4346,
-        "previous": 0.4229,
-        "delta": 0.0117,
-        "rolling_1d": 0.4318,
+        "current": 0.4227,
+        "previous": 0.4346,
+        "delta": -0.0119,
+        "rolling_1d": 0.4294,
         "rolling_3d": 0.4267,
         "direction": "stable"
       },
       "tidal_gravity_operator": null,
       "cross_layer_activation_operator": {
-        "current": 0.3478,
-        "previous": 0.3412,
-        "delta": 0.0066,
-        "rolling_1d": 0.3466,
-        "rolling_3d": 0.3348,
+        "current": 0.3327,
+        "previous": 0.3478,
+        "delta": -0.0151,
+        "rolling_1d": 0.3395,
+        "rolling_3d": 0.336,
         "direction": "stable"
       }
     },
     "lead_lag": {
       "thermal_t__L3_atmosphere_t+1": {
-        "pearson": -0.4502,
-        "n_pairs": 652,
+        "pearson": -0.4526,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "thermal_t__L3_atmosphere_t+2": {
-        "pearson": -0.4378,
-        "n_pairs": 651,
+        "pearson": -0.4403,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "thermal_t__L3_atmosphere_t+4": {
-        "pearson": -0.5159,
-        "n_pairs": 649,
+        "pearson": -0.518,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "thermal_t__L6_resonance_field_t+1": {
-        "pearson": -0.3127,
-        "n_pairs": 652,
+        "pearson": -0.3133,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "thermal_t__L6_resonance_field_t+2": {
-        "pearson": -0.3073,
-        "n_pairs": 651,
+        "pearson": -0.3079,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "thermal_t__L6_resonance_field_t+4": {
-        "pearson": -0.3107,
-        "n_pairs": 649,
+        "pearson": -0.3113,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "electric_t__L5_global_electric_circuit_t+1": {
-        "pearson": 0.4309,
-        "n_pairs": 652,
+        "pearson": 0.4308,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "electric_t__L5_global_electric_circuit_t+2": {
-        "pearson": 0.3248,
-        "n_pairs": 651,
+        "pearson": 0.3249,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "electric_t__L5_global_electric_circuit_t+4": {
-        "pearson": 0.3828,
-        "n_pairs": 649,
+        "pearson": 0.383,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "ionization_t__L4_ionosphere_t+1": {
-        "pearson": 0.4221,
-        "n_pairs": 652,
+        "pearson": 0.4214,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "ionization_t__L4_ionosphere_t+2": {
-        "pearson": 0.3875,
-        "n_pairs": 651,
+        "pearson": 0.3876,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "ionization_t__L4_ionosphere_t+4": {
-        "pearson": 0.4554,
-        "n_pairs": 649,
+        "pearson": 0.4538,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "ionization_t__L6_resonance_field_t+1": {
-        "pearson": 0.4036,
-        "n_pairs": 652,
+        "pearson": 0.4033,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "ionization_t__L6_resonance_field_t+2": {
-        "pearson": 0.3476,
-        "n_pairs": 651,
+        "pearson": 0.3477,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "ionization_t__L6_resonance_field_t+4": {
-        "pearson": 0.3075,
-        "n_pairs": 649,
+        "pearson": 0.3068,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "resonance_model_t__L5_global_electric_circuit_t+1": {
-        "pearson": 0.3238,
-        "n_pairs": 652,
+        "pearson": 0.3237,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "resonance_model_t__L6_resonance_field_t+2": {
-        "pearson": 0.3371,
-        "n_pairs": 651,
+        "pearson": 0.3374,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "resonance_model_t__L6_resonance_field_t+4": {
-        "pearson": 0.3935,
-        "n_pairs": 649,
+        "pearson": 0.3936,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "cross_layer_activation_t__L3_atmosphere_t+1": {
-        "pearson": -0.6128,
-        "n_pairs": 652,
+        "pearson": -0.6148,
+        "n_pairs": 653,
         "lag_snapshots": 1
       },
       "cross_layer_activation_t__L3_atmosphere_t+2": {
-        "pearson": -0.5936,
-        "n_pairs": 651,
+        "pearson": -0.5956,
+        "n_pairs": 652,
         "lag_snapshots": 2
       },
       "cross_layer_activation_t__L3_atmosphere_t+4": {
-        "pearson": -0.6512,
-        "n_pairs": 649,
+        "pearson": -0.6533,
+        "n_pairs": 650,
         "lag_snapshots": 4
       },
       "cross_layer_activation_t__L6_resonance_field_t+4": {
-        "pearson": -0.3157,
-        "n_pairs": 649,
+        "pearson": -0.3162,
+        "n_pairs": 650,
         "lag_snapshots": 4
       }
     },
     "operator_regimes": {
       "counts": {
         "surface_prepared_delayed": 34,
-        "mixed": 237,
-        "space_weather_mode": 212,
+        "mixed": 238,
+        "space_weather_mode": 213,
         "resonance_residual": 41,
-        "thermal_electric_resonance_coupled": 25,
+        "thermal_electric_resonance_coupled": 24,
         "electric_without_resonance": 13,
         "quiet_background": 4,
         "thermal_electric_coupled": 87
@@ -1973,12 +1992,12 @@
           "p67": 0.483
         },
         "electric_operator": {
-          "p33": 0.267,
+          "p33": 0.268,
           "p67": 0.359
         },
         "ionization_operator": {
           "p33": 0.258,
-          "p67": 0.308
+          "p67": 0.307
         },
         "geomagnetic_operator": {
           "p33": 0.125,
@@ -4650,7 +4669,7 @@
           "date": "2026-10-06",
           "slot": "night",
           "state": "seasonal_transition_state",
-          "regime": "thermal_electric_resonance_coupled"
+          "regime": "space_weather_mode"
         },
         {
           "date": "2026-10-06",
@@ -5911,6 +5930,12 @@
           "slot": "midday",
           "state": "seasonal_transition_state",
           "regime": "space_weather_mode"
+        },
+        {
+          "date": "2026-11-29",
+          "slot": "evening",
+          "state": "seasonal_transition_state",
+          "regime": "mixed"
         }
       ]
     },
@@ -5963,45 +5988,45 @@
       "seasonal_transition_state": {
         "all_operators": {
           "thermal_operator": {
-            "mean_t_minus_1": 0.4843,
-            "n": 634
+            "mean_t_minus_1": 0.4845,
+            "n": 635
           },
           "electric_operator": {
             "mean_t_minus_1": 0.3179,
-            "n": 634
+            "n": 635
           },
           "ionization_operator": {
             "mean_t_minus_1": 0.2833,
-            "n": 634
+            "n": 635
           },
           "geomagnetic_operator": {
-            "mean_t_minus_1": 0.1741,
-            "n": 634
+            "mean_t_minus_1": 0.1742,
+            "n": 635
           },
           "resonance_model_operator": {
             "mean_t_minus_1": 0.4363,
-            "n": 634
+            "n": 635
           },
           "cross_layer_activation_operator": {
-            "mean_t_minus_1": 0.2325,
-            "n": 634
+            "mean_t_minus_1": 0.2326,
+            "n": 635
           }
         },
         "top_3": [
           {
             "op": "thermal_operator",
-            "mean_t_minus_1": 0.4843,
-            "n": 634
+            "mean_t_minus_1": 0.4845,
+            "n": 635
           },
           {
             "op": "resonance_model_operator",
             "mean_t_minus_1": 0.4363,
-            "n": 634
+            "n": 635
           },
           {
             "op": "electric_operator",
             "mean_t_minus_1": 0.3179,
-            "n": 634
+            "n": 635
           }
         ]
       },
@@ -6144,8 +6169,8 @@
     "operator_combinations": {
       "cross_layer_activation + thermal": {
         "count": 185,
-        "mean_l3_delta_next": 0.0015,
-        "pct_l3_rising_next": 21.7
+        "mean_l3_delta_next": 0.0012,
+        "pct_l3_rising_next": 21.2
       },
       "geomagnetic + resonance_model": {
         "count": 140,
@@ -6163,9 +6188,9 @@
         "pct_l3_rising_next": 14.9
       },
       "electric + thermal": {
-        "count": 112,
+        "count": 111,
         "mean_l3_delta_next": 0.012,
-        "pct_l3_rising_next": 24.1
+        "pct_l3_rising_next": 24.3
       },
       "geomagnetic + ionization + resonance_model": {
         "count": 104
@@ -6190,42 +6215,42 @@
       }
     },
     "operator_dl3_correlation": {
-      "thermal_operator": -0.3032,
-      "electric_operator": 0.0998,
-      "ionization_operator": 0.2489,
-      "geomagnetic_operator": 0.066,
-      "resonance_model_operator": 0.3507,
-      "cross_layer_activation_operator": -0.2761
+      "thermal_operator": -0.3135,
+      "electric_operator": 0.0938,
+      "ionization_operator": 0.2613,
+      "geomagnetic_operator": 0.0751,
+      "resonance_model_operator": 0.3578,
+      "cross_layer_activation_operator": -0.2875
     },
     "latest_ranking": [
       {
         "operator": "thermal_operator",
-        "score": 0.5775,
+        "score": 0.5699,
         "interpretation": "moderate thermische Vorbereitung vorhanden"
       },
       {
         "operator": "resonance_model_operator",
-        "score": 0.4346,
+        "score": 0.4227,
         "interpretation": "modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus"
       },
       {
+        "operator": "electric_operator",
+        "score": 0.3583,
+        "interpretation": "moderate elektrische Kopplung"
+      },
+      {
         "operator": "cross_layer_activation_operator",
-        "score": 0.3478,
+        "score": 0.3327,
         "interpretation": "schwache Übergangsspannung bei L2_to_L3"
       },
       {
-        "operator": "electric_operator",
-        "score": 0.3173,
-        "interpretation": "GEC nahe Referenz, keine elektrische Aktivierung"
-      },
-      {
         "operator": "ionization_operator",
-        "score": 0.2938,
-        "interpretation": "moderate ionosphärische Modulation"
+        "score": 0.2173,
+        "interpretation": "ruhige Ionosphäre, minimaler Strahlungseffekt"
       },
       {
         "operator": "geomagnetic_operator",
-        "score": 0.2127,
+        "score": 0.1099,
         "interpretation": "ruhige geomagnetische Bedingungen"
       }
     ],
@@ -6236,7 +6261,7 @@
     "phase_distribution": {
       "warm_neutral": 32,
       "el_nino_candidate": 142,
-      "el_nino": 497
+      "el_nino": 498
     },
     "nino34_trend_per_snap": 0.00363,
     "layer_scores_by_phase": {
@@ -6296,29 +6321,29 @@
       },
       "el_nino": {
         "L2": {
-          "mean": 0.6539,
-          "std": 0.0839,
-          "n": 497
+          "mean": 0.6541,
+          "std": 0.084,
+          "n": 498
         },
         "L3": {
-          "mean": 0.1848,
-          "std": 0.0546,
-          "n": 497
+          "mean": 0.1846,
+          "std": 0.0547,
+          "n": 498
         },
         "L4": {
-          "mean": 0.3053,
+          "mean": 0.3052,
           "std": 0.049,
-          "n": 497
+          "n": 498
         },
         "L5": {
-          "mean": 0.3258,
+          "mean": 0.3259,
           "std": 0.0479,
-          "n": 497
+          "n": 498
         },
         "L6": {
-          "mean": 0.2687,
+          "mean": 0.2686,
           "std": 0.035,
-          "n": 497
+          "n": 498
         }
       }
     },
@@ -6334,9 +6359,9 @@
         "mean_L3_after": 0.2027
       },
       "el_nino": {
-        "n": 496,
-        "pearson_L2_L3_lag1": -0.5473,
-        "mean_L3_after": 0.1848
+        "n": 497,
+        "pearson_L2_L3_lag1": -0.5492,
+        "mean_L3_after": 0.1846
       }
     },
     "l5_after_l3_active_by_phase": {},
@@ -6352,7 +6377,7 @@
         "normal_background_state": 2
       },
       "el_nino": {
-        "seasonal_transition_state": 488,
+        "seasonal_transition_state": 489,
         "geomagnetic_disturbance_state": 7,
         "cavity_condition_shift_state": 2
       }
@@ -6369,9 +6394,9 @@
       "system_axis": "water_energy_stress",
       "enso_macro_phase": "el_nino",
       "enso_event_risk": "active_event",
-      "surface_activation": 0.6539,
-      "atmospheric_activation": 0.1848,
-      "electric_activation": 0.3258,
+      "surface_activation": 0.6541,
+      "atmospheric_activation": 0.1846,
+      "electric_activation": 0.3259,
       "coupling_pattern": "L2 elevated while L3 remains weak",
       "feedback_risk": "low_medium",
       "confidence": "robust_candidate",
@@ -6653,7 +6678,7 @@
       "question": "Sagt combined_activation_score (ΔL3+L5+L6) anomalous_resonance besser voraus als ΔL3 allein?",
       "pattern_status": "unclear",
       "evidence_level": "moderate_evidence",
-      "n": 83,
+      "n": 84,
       "effect_size": 0.0,
       "pearson": null,
       "lag": null,
@@ -6667,8 +6692,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "composite of L3+L5+L6 used to predict a state derived from the same layers",
@@ -6694,8 +6719,8 @@
       "include_in_report": true,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "not_manually_reviewed",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "Backbone-Review: unabhaengiges Abendmuster (anomalous_resonance nur abends), aber nur ~6 Ereignisse. Nur als Untersuchungs-/Beobachtungsfilter nutzen (\"Abendfenster erhoeht Prioritaet\"), nicht als Regel \"Abend=Anomalie\".",
       "evidence_independence": "independent",
       "independence_reason": "temporal pattern on external time-of-day annotation",
@@ -6707,13 +6732,13 @@
       "question": "Leben L2 (Wochen-Trend) und L3 (Tagesrhythmus) auf verschiedenen Zeitskalen?",
       "pattern_status": "detected",
       "evidence_level": "robust_candidate",
-      "n": 671,
+      "n": 672,
       "effect_size": null,
-      "pearson": -0.5159,
+      "pearson": -0.5178,
       "lag": null,
       "source_metric": "pearson_L2_L3",
       "mechanism": "L2 = SST/ENSO (Wochen-Skala), L3 = konvektive Aktivität (Tages-Skala)",
-      "evidence": "Pearson L2 vs L3 = -0.5159. L2 Trend=+0.00034/Snap, L3 Trend=-0.00009/Snap. Gap-Trend=+0.00044/Snap.",
+      "evidence": "Pearson L2 vs L3 = -0.5178. L2 Trend=+0.00034/Snap, L3 Trend=-0.00010/Snap. Gap-Trend=+0.00044/Snap.",
       "next_step": "Verzögerte Korrelation L2(t) vs L3(t+24h/48h/7d) prüfen.",
       "priority": "high",
       "category": "core",
@@ -6721,8 +6746,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "not_manually_reviewed",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "independent",
       "independence_reason": "raw cross-layer correlation (pearson_L2_L3); distinct measured layers, no shared inputs",
@@ -6734,13 +6759,13 @@
       "question": "Moduliert L6_evening die Carnegie-Amplitude (L5 abends)?",
       "pattern_status": "detected",
       "evidence_level": "moderate_evidence",
-      "n": 83,
+      "n": 84,
       "effect_size": null,
-      "pearson": 0.5173,
+      "pearson": 0.5083,
       "lag": null,
       "source_metric": "pearson_L5evening_vs_L6_evening",
       "mechanism": "Gewitteraktivität (L3) treibt GEC-Generator → L5-Amplitude",
-      "evidence": "Pearson L5_evening vs L6_evening = +0.517 über 83 Abende.",
+      "evidence": "Pearson L5_evening vs L6_evening = +0.508 über 84 Abende.",
       "next_step": "Mehr Abend-Snapshots. Alle Kandidaten-Variablen tabellarisch vergleichen.",
       "priority": "high",
       "category": "core",
@@ -6748,8 +6773,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_proxy",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_proxy",
       "independence_reason": "raw correlation but involves a proxy layer (L6/resonance): pearson_L5evening_vs_L6_evening",
@@ -6761,13 +6786,13 @@
       "question": "Ist cross_layer_activation_operator ein Vorläufer für ΔL3-Aktivierung?",
       "pattern_status": "unclear",
       "evidence_level": "moderate_evidence",
-      "n": 80,
+      "n": 81,
       "effect_size": null,
-      "pearson": -0.2761,
+      "pearson": -0.2875,
       "lag": null,
       "source_metric": "cross_layer_activation_operator",
       "mechanism": "Gap zwischen vorbereiteter und nicht-aktivierter Schicht als Aktivierungsspannung",
-      "evidence": "Pearson cross_layer_activation vs ΔL3 = -0.276 (n=80).",
+      "evidence": "Pearson cross_layer_activation vs ΔL3 = -0.287 (n=81).",
       "next_step": "Mehr Operator-Snapshots. Lead-Lag bei t+1 und t+2 prüfen.",
       "priority": "high",
       "category": "core",
@@ -6775,8 +6800,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "cross_layer_activation_operator is composed from L3_atmosphere; cannot be an independent predictor of L3_atmosphere",
@@ -6802,8 +6827,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_proxy",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_proxy",
       "independence_reason": "cavity_gate built from L4 + L6(proxy); also very low n",
@@ -6815,13 +6840,13 @@
       "question": "Sagt thermal_t(t) den Wert L3_atmosphere_t+1 voraus?",
       "pattern_status": "unclear",
       "evidence_level": "robust_candidate",
-      "n": 652,
+      "n": 653,
       "effect_size": null,
-      "pearson": -0.4502,
+      "pearson": -0.4526,
       "lag": 1,
       "source_metric": "thermal_t__L3_atmosphere_t+1",
       "mechanism": null,
-      "evidence": "Pearson=-0.450, n=652, Lag=1 Snapshots (~6h).",
+      "evidence": "Pearson=-0.453, n=653, Lag=1 Snapshots (~6h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6829,8 +6854,8 @@
       "include_in_report": true,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "not_manually_reviewed",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "Backbone-Review: einziger sauberer Cross-Scale-Praediktor (thermal nur aus L2, kein L3). STRESS-TEST (n=89, 116-Snapshot-History, 2026-06-26): Baseline r=+0.355; thermal(t)->L3(t) gleichzeitig nur +0.16; L3-Autokorr +0.38. (1) Tagesgang-Kontrolle deseasonalisiert r=+0.388 -> BESTANDEN. (3) Partialkorrelation r(th_t,L3_t+1|L3_t)=+0.322 -> BESTANDEN (kein Autokorr-Artefakt). (2) ENSO-Regime NICHT pruefbar: alle Snapshots el_nino. (4) Zeit-Lags unregelmaessig (Median 11.1h, 0-24.9h); bei 4-8h-Gap r=+0.873 aber n=5 -> unterpowert. VERDIKT: ueberlebt die kontrollierbaren Falsifikationen, bleibt aber reviewed_test (nicht promoten) bis: ENSO-Spanne im Datensatz, regelmaessigere/zeitnormierte Snapshots, und Re-Test nach H_meso_conv-Einbau (prueft ob der Effekt durch Meso-Organisation vermittelt wird).",
       "evidence_independence": "independent",
       "independence_reason": "thermal_operator does not contain L3_atmosphere; cross-scale lead-lag is admissible",
@@ -6842,13 +6867,13 @@
       "question": "Sagt thermal_t(t) den Wert L3_atmosphere_t+2 voraus?",
       "pattern_status": "unclear",
       "evidence_level": "robust_candidate",
-      "n": 651,
+      "n": 652,
       "effect_size": null,
-      "pearson": -0.4378,
+      "pearson": -0.4403,
       "lag": 2,
       "source_metric": "thermal_t__L3_atmosphere_t+2",
       "mechanism": null,
-      "evidence": "Pearson=-0.438, n=651, Lag=2 Snapshots (~12h).",
+      "evidence": "Pearson=-0.440, n=652, Lag=2 Snapshots (~12h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6856,8 +6881,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "not_manually_reviewed",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "independent",
       "independence_reason": "thermal_operator does not contain L3_atmosphere; cross-scale lead-lag is admissible",
@@ -6869,13 +6894,13 @@
       "question": "Sagt thermal_t(t) den Wert L3_atmosphere_t+4 voraus?",
       "pattern_status": "detected",
       "evidence_level": "robust_candidate",
-      "n": 649,
+      "n": 650,
       "effect_size": null,
-      "pearson": -0.5159,
+      "pearson": -0.518,
       "lag": 4,
       "source_metric": "thermal_t__L3_atmosphere_t+4",
       "mechanism": null,
-      "evidence": "Pearson=-0.516, n=649, Lag=4 Snapshots (~24h).",
+      "evidence": "Pearson=-0.518, n=650, Lag=4 Snapshots (~24h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6883,8 +6908,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "not_manually_reviewed",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "independent",
       "independence_reason": "thermal_operator does not contain L3_atmosphere; cross-scale lead-lag is admissible",
@@ -6896,13 +6921,13 @@
       "question": "Sagt electric_t(t) den Wert L5_global_electric_circuit_t+1 voraus?",
       "pattern_status": "unclear",
       "evidence_level": "robust_candidate",
-      "n": 652,
+      "n": 653,
       "effect_size": null,
-      "pearson": 0.4309,
+      "pearson": 0.4308,
       "lag": 1,
       "source_metric": "electric_t__L5_global_electric_circuit_t+1",
       "mechanism": null,
-      "evidence": "Pearson=+0.431, n=652, Lag=1 Snapshots (~6h).",
+      "evidence": "Pearson=+0.431, n=653, Lag=1 Snapshots (~6h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6910,8 +6935,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "electric_operator is composed from L5_global_electric_circuit; predicting L5_global_electric_circuit_t+1 is partly self-prediction (layer autocorrelated; lag reduces but does not remove the confound)",
@@ -6923,13 +6948,13 @@
       "question": "Sagt ionization_t(t) den Wert L4_ionosphere_t+1 voraus?",
       "pattern_status": "unclear",
       "evidence_level": "robust_candidate",
-      "n": 652,
+      "n": 653,
       "effect_size": null,
-      "pearson": 0.4221,
+      "pearson": 0.4214,
       "lag": 1,
       "source_metric": "ionization_t__L4_ionosphere_t+1",
       "mechanism": null,
-      "evidence": "Pearson=+0.422, n=652, Lag=1 Snapshots (~6h).",
+      "evidence": "Pearson=+0.421, n=653, Lag=1 Snapshots (~6h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6937,8 +6962,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "ionization_operator is composed from L4_ionosphere; predicting L4_ionosphere_t+1 is partly self-prediction (layer autocorrelated; lag reduces but does not remove the confound)",
@@ -6950,13 +6975,13 @@
       "question": "Sagt ionization_t(t) den Wert L4_ionosphere_t+4 voraus?",
       "pattern_status": "unclear",
       "evidence_level": "robust_candidate",
-      "n": 649,
+      "n": 650,
       "effect_size": null,
-      "pearson": 0.4554,
+      "pearson": 0.4538,
       "lag": 4,
       "source_metric": "ionization_t__L4_ionosphere_t+4",
       "mechanism": null,
-      "evidence": "Pearson=+0.455, n=649, Lag=4 Snapshots (~24h).",
+      "evidence": "Pearson=+0.454, n=650, Lag=4 Snapshots (~24h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6964,8 +6989,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "ionization_operator is composed from L4_ionosphere; predicting L4_ionosphere_t+4 is partly self-prediction (layer autocorrelated; lag reduces but does not remove the confound)",
@@ -6977,13 +7002,13 @@
       "question": "Sagt ionization_t(t) den Wert L6_resonance_field_t+1 voraus?",
       "pattern_status": "unclear",
       "evidence_level": "robust_candidate",
-      "n": 652,
+      "n": 653,
       "effect_size": null,
-      "pearson": 0.4036,
+      "pearson": 0.4033,
       "lag": 1,
       "source_metric": "ionization_t__L6_resonance_field_t+1",
       "mechanism": null,
-      "evidence": "Pearson=+0.404, n=652, Lag=1 Snapshots (~6h).",
+      "evidence": "Pearson=+0.403, n=653, Lag=1 Snapshots (~6h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -6991,8 +7016,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "not_manually_reviewed",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "independent",
       "independence_reason": "ionization_operator does not contain L6_resonance_field; cross-scale lead-lag is admissible",
@@ -7004,13 +7029,13 @@
       "question": "Sagt cross_layer_activation_t(t) den Wert L3_atmosphere_t+1 voraus?",
       "pattern_status": "detected",
       "evidence_level": "robust_candidate",
-      "n": 652,
+      "n": 653,
       "effect_size": null,
-      "pearson": -0.6128,
+      "pearson": -0.6148,
       "lag": 1,
       "source_metric": "cross_layer_activation_t__L3_atmosphere_t+1",
       "mechanism": null,
-      "evidence": "Pearson=-0.613, n=652, Lag=1 Snapshots (~6h).",
+      "evidence": "Pearson=-0.615, n=653, Lag=1 Snapshots (~6h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -7018,8 +7043,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "cross_layer_activation_operator is composed from L3_atmosphere; predicting L3_atmosphere_t+1 is partly self-prediction (layer autocorrelated; lag reduces but does not remove the confound)",
@@ -7031,13 +7056,13 @@
       "question": "Sagt cross_layer_activation_t(t) den Wert L3_atmosphere_t+2 voraus?",
       "pattern_status": "detected",
       "evidence_level": "robust_candidate",
-      "n": 651,
+      "n": 652,
       "effect_size": null,
-      "pearson": -0.5936,
+      "pearson": -0.5956,
       "lag": 2,
       "source_metric": "cross_layer_activation_t__L3_atmosphere_t+2",
       "mechanism": null,
-      "evidence": "Pearson=-0.594, n=651, Lag=2 Snapshots (~12h).",
+      "evidence": "Pearson=-0.596, n=652, Lag=2 Snapshots (~12h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -7045,8 +7070,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "cross_layer_activation_operator is composed from L3_atmosphere; predicting L3_atmosphere_t+2 is partly self-prediction (layer autocorrelated; lag reduces but does not remove the confound)",
@@ -7058,13 +7083,13 @@
       "question": "Sagt cross_layer_activation_t(t) den Wert L3_atmosphere_t+4 voraus?",
       "pattern_status": "detected",
       "evidence_level": "robust_candidate",
-      "n": 649,
+      "n": 650,
       "effect_size": null,
-      "pearson": -0.6512,
+      "pearson": -0.6533,
       "lag": 4,
       "source_metric": "cross_layer_activation_t__L3_atmosphere_t+4",
       "mechanism": null,
-      "evidence": "Pearson=-0.651, n=649, Lag=4 Snapshots (~24h).",
+      "evidence": "Pearson=-0.653, n=650, Lag=4 Snapshots (~24h).",
       "next_step": "Mechanismus identifizieren. n >= 10 abwarten.",
       "priority": "low",
       "category": "exploratory_leadlag",
@@ -7072,8 +7097,8 @@
       "include_in_report": false,
       "include_in_model_logic": false,
       "promotion_blocked_reason": "confound:confounded_circular",
-      "generated_at": "2026-11-29T17:00:54.013305Z",
-      "source_snapshots": 671,
+      "generated_at": "2026-11-29T21:51:11.461277Z",
+      "source_snapshots": 672,
       "reviewer_notes": "",
       "evidence_independence": "confounded_circular",
       "independence_reason": "cross_layer_activation_operator is composed from L3_atmosphere; predicting L3_atmosphere_t+4 is partly self-prediction (layer autocorrelated; lag reduces but does not remove the confound)",
@@ -7084,25 +7109,25 @@
     "atmosphere_state_vector": {
       "dominant_state": "seasonal_transition_state",
       "layer_means": {
-        "L0_external_drivers": 0.1928,
+        "L0_external_drivers": 0.1927,
         "L1_planetary_body": 0.4124,
-        "L2_surface_zone": 0.6326,
-        "L3_atmosphere": 0.1881,
-        "L4_ionosphere": 0.3102,
+        "L2_surface_zone": 0.6328,
+        "L3_atmosphere": 0.188,
+        "L4_ionosphere": 0.3101,
         "L5_global_electric_circuit": 0.3386,
-        "L6_resonance_field": 0.2789
+        "L6_resonance_field": 0.2788
       },
       "downstream_score": 0.2685,
-      "preparation_score": 0.6326,
-      "external_score": 0.1928
+      "preparation_score": 0.6328,
+      "external_score": 0.1927
     },
     "atmosphere_regime": {
       "system_axis": "water_energy_stress",
       "enso_macro_phase": "el_nino",
       "enso_event_risk": "active_event",
-      "surface_activation": 0.6539,
-      "atmospheric_activation": 0.1848,
-      "electric_activation": 0.3258,
+      "surface_activation": 0.6541,
+      "atmospheric_activation": 0.1846,
+      "electric_activation": 0.3259,
       "coupling_pattern": "L2 elevated while L3 remains weak",
       "feedback_risk": "low_medium",
       "confidence": "robust_candidate",
@@ -7112,32 +7137,32 @@
       "operator_vector": [
         {
           "operator": "thermal_operator",
-          "score": 0.5775,
+          "score": 0.5699,
           "interpretation": "moderate thermische Vorbereitung vorhanden"
         },
         {
           "operator": "resonance_model_operator",
-          "score": 0.4346,
+          "score": 0.4227,
           "interpretation": "modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus"
         },
         {
+          "operator": "electric_operator",
+          "score": 0.3583,
+          "interpretation": "moderate elektrische Kopplung"
+        },
+        {
           "operator": "cross_layer_activation_operator",
-          "score": 0.3478,
+          "score": 0.3327,
           "interpretation": "schwache Übergangsspannung bei L2_to_L3"
         },
         {
-          "operator": "electric_operator",
-          "score": 0.3173,
-          "interpretation": "GEC nahe Referenz, keine elektrische Aktivierung"
-        },
-        {
           "operator": "ionization_operator",
-          "score": 0.2938,
-          "interpretation": "moderate ionosphärische Modulation"
+          "score": 0.2173,
+          "interpretation": "ruhige Ionosphäre, minimaler Strahlungseffekt"
         },
         {
           "operator": "geomagnetic_operator",
-          "score": 0.2127,
+          "score": 0.1099,
           "interpretation": "ruhige geomagnetische Bedingungen"
         }
       ],
@@ -7150,7 +7175,7 @@
     },
     "confidence": "robust_candidate",
     "ready_for_macro_layer": true,
-    "n_snapshots": 671
+    "n_snapshots": 672
   },
   "independence_audit": {
     "version": "1.1",
