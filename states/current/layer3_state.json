@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-29T21:50:48.370318Z",
+  "timestamp": "2026-11-30T02:01:34.485564Z",
   "layer": 3,
   "name": "Atmosphaere / Wetter / Konvektion",
-  "score": 0.0865,
+  "score": 0.0708,
   "level": "ruhig",
   "confidence": 1.0,
   "score_basis": "5/5 dynamische Komponenten; 6/6 Atmosphärenpunkte",
@@ -16,7 +16,7 @@
   },
   "components": {
     "Konvektions-Intensität (CAPE)": {
-      "score": 0.0906,
+      "score": 0.0394,
       "source": "primary",
       "dynamic": true
     },
@@ -26,12 +26,12 @@
       "dynamic": true
     },
     "Gewitteraktivität": {
-      "score": 0.1475,
+      "score": 0.1365,
       "source": "primary",
       "dynamic": true
     },
     "Schumann-Anregungs-Potenzial": {
-      "score": 0.1946,
+      "score": 0.1782,
       "source": "derived",
       "dynamic": true
     },
@@ -42,28 +42,28 @@
     }
   },
   "raw_values": {
-    "CAPE_mean_Jkg": 271.7,
-    "CIN_mean_Jkg": 5.8,
-    "CloudCover_mean_pct": 69.0,
-    "CloudCover_convective_mean_pct": 53.5,
+    "CAPE_mean_Jkg": 118.3,
+    "CIN_mean_Jkg": 63.3,
+    "CloudCover_mean_pct": 73.3,
+    "CloudCover_convective_mean_pct": 60.0,
     "CloudCover_convective_max_pct": 100.0,
-    "CloudCover_convland_mean_pct": 68.0,
+    "CloudCover_convland_mean_pct": 46.7,
     "CloudCover_convland_max_pct": 100.0,
-    "LI_mean_K": 7.38,
+    "LI_mean_K": 7.48,
     "thunder_points_WMO": 0,
     "storm_events_EONET": 0,
     "Kp_current": 0.0,
     "xray_context": {
-      "flux": 3.4060298048643745e-07,
+      "flux": 3.645651815986639e-07,
       "class": "B"
     },
     "kp_note": "geomagnetischer Kontext, kein Blitz-Proxy",
-    "schumann_potential": 0.1946,
+    "schumann_potential": 0.1782,
     "messpunkte": [
       {
         "point": "Mitteleuropa",
         "cape": 0.0,
-        "li": 20.9,
+        "li": 18.8,
         "thunderstorm": false,
         "thunder_score": 0.15,
         "cloud": 100.0,
@@ -73,52 +73,52 @@
       {
         "point": "Tropen (Kongo)",
         "cape": 0.0,
-        "li": 1.3,
+        "li": 0.1,
         "thunderstorm": false,
-        "thunder_score": 0.216,
-        "cloud": 79.0,
-        "cin": 0.0,
-        "schumann_contribution": 0.202
+        "thunder_score": 0.183,
+        "cloud": 40.0,
+        "cin": 188.0,
+        "schumann_contribution": 0.171
       },
       {
         "point": "Arktis",
         "cape": 0.0,
-        "li": 11.5,
+        "li": 11.3,
         "thunderstorm": false,
         "thunder_score": 0.15,
         "cloud": 100.0,
-        "cin": 6.0,
+        "cin": 0.0,
         "schumann_contribution": 0.045
       },
       {
         "point": "Pazifik (ITCZ)",
-        "cape": 1040.0,
-        "li": -3.4,
+        "cape": 680.0,
+        "li": -2.8,
         "thunderstorm": false,
-        "thunder_score": 0.315,
-        "cloud": 10.0,
-        "cin": 1.0,
-        "schumann_contribution": 0.289
+        "thunder_score": 0.401,
+        "cloud": 100.0,
+        "cin": 0.0,
+        "schumann_contribution": 0.368
       },
       {
         "point": "Amazonia",
-        "cape": 590.0,
-        "li": -3.0,
+        "cape": 30.0,
+        "li": -0.4,
         "thunderstorm": false,
-        "thunder_score": 0.396,
+        "thunder_score": 0.286,
         "cloud": 100.0,
-        "cin": 28.0,
-        "schumann_contribution": 0.363
+        "cin": 192.0,
+        "schumann_contribution": 0.262
       },
       {
         "point": "Sahel",
         "cape": 0.0,
-        "li": 17.0,
+        "li": 17.9,
         "thunderstorm": false,
-        "thunder_score": 0.037,
-        "cloud": 25.0,
+        "thunder_score": 0.0,
+        "cloud": 0.0,
         "cin": 0.0,
-        "schumann_contribution": 0.029
+        "schumann_contribution": 0.0
       }
     ]
   },
@@ -137,7 +137,7 @@
     "layer6_pattern": "ruhige Atmosphaere – keine starke Mustermodulation"
   },
   "layer0_context": {
-    "score": 0.122,
+    "score": 0.1366,
     "level": "ruhig",
     "dominant_driver": "none"
   },
@@ -146,11 +146,11 @@
     "level": "moderat"
   },
   "layer2_context": {
-    "score": 0.7519,
+    "score": 0.7487,
     "level": "aktiv",
     "thunderstorm_trigger": true,
-    "conv_potential": 0.776,
+    "conv_potential": 0.773,
     "enso_phase": "strong_el_nino"
   },
-  "state_summary": "Layer-3-Zustand: ruhig. CAPE-Mittel 272 J/kg. LI-Mittel 7.4 K. 0 WMO-Gewitterpunkte, 0 NASA-Sturmereignisse. Schumann-Potenzial: 0.195. Datenvollstaendigkeit: 100%. L2-Eingang: aktiv (Conv=0.78, Thunder-Trigger=True)."
+  "state_summary": "Layer-3-Zustand: ruhig. CAPE-Mittel 118 J/kg. LI-Mittel 7.5 K. 0 WMO-Gewitterpunkte, 0 NASA-Sturmereignisse. Schumann-Potenzial: 0.178. Datenvollstaendigkeit: 100%. L2-Eingang: aktiv (Conv=0.77, Thunder-Trigger=True)."
 }
