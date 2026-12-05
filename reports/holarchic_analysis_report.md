@@ -1,7 +1,7 @@
 # Holarchic Coupling Analysis — Report V1
 
-**Run:** 2026-12-05T02:32:29.449737+00:00  
-**Snapshots:** 688  
+**Run:** 2026-12-05T10:52:06.300237+00:00  
+**Snapshots:** 689  
 **Holons:** 11 (0 uninstrumented)
 
 ## 1. Welche Skala dominiert?
@@ -9,17 +9,17 @@
 | Holon | Layer | Scale | mean score | Status |
 |---|---|---|---|---|
 | H_external | L0 | global | 0.192 | measured |
-| H_lithosphere | L1 | global | 0.414 | measured |
+| H_lithosphere | L1 | global | 0.415 | measured |
 | H_macro_ocean | L2 | basin/global | 0.636 | measured |
 | H_meso_conv | L2p5 | regional | 0.735 | proxy |
-| H_micro_storm | L3 | local | 0.186 | measured |
+| H_micro_storm | L3 | local | 0.185 | measured |
 | H_field_iono | L4 | global | 0.310 | measured |
 | H_field_gec | L5 | global | 0.339 | measured |
 | H_field_reso | L6 | global | 0.278 | proxy |
 | H_obs_diag | L7 | system | **n/a** | measured (keine Werte) |
 | H_obs_learn | L8 | system | **n/a** | measured (keine Werte) |
 | H_obs_valid | L9 | system | **n/a** | measured (keine Werte) |
-Makro-Vorbereitung (`H_macro_ocean`) ist der höchste physische Score, Mikro-Aktivierung (`H_micro_storm`) der niedrigste. Die Meso-Skala ist instrumentiert (Wolken-Uebergangsproxy, `confound_type=proxy`); n=518 Snapshots mit Meso-Daten, s. Kopplungstabelle unten.
+Makro-Vorbereitung (`H_macro_ocean`) ist der höchste physische Score, Mikro-Aktivierung (`H_micro_storm`) der niedrigste. Die Meso-Skala ist instrumentiert (Wolken-Uebergangsproxy, `confound_type=proxy`); n=519 Snapshots mit Meso-Daten, s. Kopplungstabelle unten.
 
 ## 2. Wo bricht die Kette?
 
@@ -27,14 +27,14 @@ Empirische Kopplungsstärken entlang der Aktivierungskette:
 
 | Span | Typ | r | n | Evidenz |
 |---|---|---|---|---|
-| H_macro_ocean→H_meso_conv | top_down_constraint | +0.261 | 518 | weak |
-| H_meso_conv→H_micro_storm | bottom_up_aggregation | -0.295 | 517 | weak |
-| H_micro_storm→H_field_gec | bottom_up_aggregation | -0.081 | 687 | negligible |
-| H_field_gec→H_field_reso | field_feedback | +0.285 | 688 | weak |
+| H_macro_ocean→H_meso_conv | top_down_constraint | +0.262 | 519 | weak |
+| H_meso_conv→H_micro_storm | bottom_up_aggregation | -0.297 | 518 | weak |
+| H_micro_storm→H_field_gec | bottom_up_aggregation | -0.082 | 688 | negligible |
+| H_field_gec→H_field_reso | field_feedback | +0.285 | 689 | weak |
 
-**Befund:** Der Downstream-Abschnitt (micro→electric→resonance) ist intakt und stark. Der einzige Bruch sitzt bei **macro→micro** und ist in 576/688 Snapshots (84%) die dominante Bruchstelle. Er ist **nicht lokalisierbar**, weil die Meso-Ebene keine Datenquelle hat.
+**Befund:** Der Downstream-Abschnitt (micro→electric→resonance) ist intakt und stark. Der einzige Bruch sitzt bei **macro→micro** und ist in 577/689 Snapshots (84%) die dominante Bruchstelle. Er ist **nicht lokalisierbar**, weil die Meso-Ebene keine Datenquelle hat.
 
-Break-Verteilung über die History: `macro_to_micro`=576, `electric_to_resonance`=42, `micro_to_electric`=40, `none`=30
+Break-Verteilung über die History: `macro_to_micro`=577, `electric_to_resonance`=42, `micro_to_electric`=40, `none`=30
 
 ## 3. Welche Rückkopplung ist plausibel?
 
