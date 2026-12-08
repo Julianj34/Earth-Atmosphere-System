@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-08T13:23:58.744216Z",
+  "timestamp": "2026-12-08T20:36:39.083563Z",
   "layer": 5,
   "name": "Global Electric Circuit",
-  "score": 0.2264,
+  "score": 0.2607,
   "level": "ruhig",
   "confidence": 1.0,
   "score_basis": "5/5 dynamische Komponenten",
@@ -15,7 +15,7 @@
   "missing_components": [],
   "components": {
     "Generator-Potenzial (aus L3)": {
-      "score": 0.4647,
+      "score": 0.4271,
       "source": "derived_from_layer3",
       "dynamic": true,
       "note": "Potenzial aus CAPE/Instabilitaet; keine bestaetigte aktive Gewitterlage"
@@ -26,7 +26,7 @@
       "dynamic": true
     },
     "GEC-Potential-Abweichung": {
-      "score": 0.0,
+      "score": 0.1933,
       "source": "derived",
       "dynamic": true
     },
@@ -36,21 +36,21 @@
       "dynamic": true
     },
     "IMF Bz Kopplung": {
-      "score": 0.134,
+      "score": 0.1497,
       "source": "primary",
       "dynamic": true
     }
   },
   "gec_state": {
-    "V_ionosphere_kV": 300.1,
-    "I_total_A": 1000.3,
-    "E_fair_weather_Vm": 130.0,
-    "J_fair_weather_pAm2": 2.18,
-    "generator_strength": 1.09,
+    "V_ionosphere_kV": 282.5,
+    "I_total_A": 941.6,
+    "E_fair_weather_Vm": 122.4,
+    "J_fair_weather_pAm2": 2.052,
+    "generator_strength": 1.026,
     "iono_cond_factor": 0.918,
     "kp_cond_mod": 1.0,
-    "delta_V_pct": 0.0,
-    "delta_I_pct": 0.0
+    "delta_V_pct": -5.8,
+    "delta_I_pct": -5.8
   },
   "gec_reference": {
     "V_iono_kV": 300.0,
@@ -63,23 +63,23 @@
     "tau_relax_min": 10.0
   },
   "coupling_matrix": {
-    "L3 → GEC\n(Gewitter/Generator)": 0.2261,
+    "L3 → GEC\n(Gewitter/Generator)": 0.1939,
     "L4 → GEC\n(Iono-Leitfähigkeit)": 0.264,
     "L1 → GEC\n(Boden-Leitfähigkeit)": 0.71,
-    "L0 → GEC\n(Solar/Kp-Modulator)": 0.1307,
-    "L2 → GEC\n(Oberfl.-Kopplung)": 0.7352
+    "L0 → GEC\n(Solar/Kp-Modulator)": 0.1309,
+    "L2 → GEC\n(Oberfl.-Kopplung)": 0.7612
   },
   "raw_values": {
     "Kp_current_1m": 0.0,
     "Kp_used_for_score": 2.0,
     "Kp_source": "primary",
     "Kp_max_24h": 2.0,
-    "IMF_Bz_nT": 0.31,
+    "IMF_Bz_nT": -0.24,
     "SW_speed_kms": null,
     "SW_density_cm3": null,
     "xray_class": "B",
     "F10.7_sfu": 110.13,
-    "CAPE_mean_Jkg": 582.0
+    "CAPE_mean_Jkg": 532.0
   },
   "thresholds": {
     "gec_elevated_pct": 15.0,
@@ -95,39 +95,39 @@
     "bz_southward_coupled": false
   },
   "downstream_expectation": {
-    "layer6_schumann": "GEC nahe Referenz (Δ +0.0%) – normale Schumann-Bedingungen",
+    "layer6_schumann": "GEC nahe Referenz (Δ -5.8%) – normale Schumann-Bedingungen",
     "schumann_amplitude": "normale Amplitude",
-    "layer7_engine": "GEC-Score 0.226 (ruhig) – dominant: Generator-Potenzial (aus L3)"
+    "layer7_engine": "GEC-Score 0.261 (ruhig) – dominant: Generator-Potenzial (aus L3)"
   },
   "layer_context": {
     "L0": {
-      "score": 0.1307,
+      "score": 0.1309,
       "level": "ruhig"
     },
     "L1": {
-      "score": 0.4188,
+      "score": 0.3571,
       "level": "moderat",
       "ocean_conductivity": 3.2
     },
     "L2": {
-      "score": 0.7388,
+      "score": 0.7449,
       "level": "aktiv"
     },
     "L3": {
-      "score": 0.2077,
+      "score": 0.178,
       "level": "ruhig",
-      "thunder_score": 0.2261,
-      "CAPE_mean": 582.0,
+      "thunder_score": 0.1939,
+      "CAPE_mean": 532.0,
       "thunder_trigger": false
     },
     "L4": {
-      "score": 0.2936,
+      "score": 0.2598,
       "level": "ruhig",
-      "cavity_height_km": 70.0,
-      "ideal_cavity_mode1_Hz": 10.4762,
+      "cavity_height_km": 87.0,
+      "ideal_cavity_mode1_Hz": 10.4486,
       "real_SR1_reference_Hz": 7.83,
       "ioniz_score": 0.264
     }
   },
-  "state_summary": "Layer-5-Zustand: ruhig. Generator-Staerke 1.09 (CAPE=582 J/kg). V_iono=300 kV (Δ +0.0% vs. Carnegie). I_total=1000 A (Δ +0.0%). Kp_1m=0.0 (score_Kp=2.0). IMF Bz=+0.3 nT. Datenvollstaendigkeit: 100%."
+  "state_summary": "Layer-5-Zustand: ruhig. Generator-Staerke 1.03 (CAPE=532 J/kg). V_iono=282 kV (Δ -5.8% vs. Carnegie). I_total=942 A (Δ -5.8%). Kp_1m=0.0 (score_Kp=2.0). IMF Bz=-0.2 nT. Datenvollstaendigkeit: 100%."
 }
