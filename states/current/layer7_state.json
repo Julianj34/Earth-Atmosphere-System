@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-10T05:05:55.627816Z",
+  "timestamp": "2026-12-10T16:58:49.684108Z",
   "engine_version": "2.0",
   "layer": 7,
   "name": "Earth Field State Engine",
   "system_state": "seasonal_transition_state",
-  "state_score": 0.7417,
+  "state_score": 0.7298,
   "state_score_method": "preparation_score",
   "state_confidence": 0.7,
-  "avg_score": 0.3313,
+  "avg_score": 0.3368,
   "avg_score_method": "mean_of_available_layers_excl_mediator_proxies",
   "state_rule_version": "1.1.0",
   "state_rule_id": "seasonal_transition",
   "aggregate_excluded": [
     "L2p5_meso"
   ],
-  "avg_confidence": 0.9357,
+  "avg_confidence": 0.9114,
   "meta_scores": {
-    "preparation_score": 0.7417,
-    "activation_score": 0.086,
-    "electric_score": 0.4109,
-    "resonance_score": 0.241,
-    "downstream_score": 0.246,
-    "cavity_gate_score": 0.2598,
-    "external_score": 0.1987
+    "preparation_score": 0.7298,
+    "activation_score": 0.1681,
+    "electric_score": 0.2325,
+    "resonance_score": 0.292,
+    "downstream_score": 0.2309,
+    "cavity_gate_score": 0.3231,
+    "external_score": 0.2179
   },
   "enso_context": {
     "phase_class": "el_nino",
@@ -34,23 +34,23 @@
     "used_in_score": true,
     "source": "cpc_weekly"
   },
-  "state_confidence_reason": "downstream_score=0.246 (L3=0.086, L5=0.411, L6=0.241). preparation_score=0.742. Downstream schwach — Vorbereitung ohne Aktivierung.",
+  "state_confidence_reason": "downstream_score=0.231 (L3=0.168, L5=0.233, L6=0.292). preparation_score=0.730. Downstream schwach — Vorbereitung ohne Aktivierung.",
   "dominance": {
     "dominant_layer": "L2_surface_zone",
-    "secondary_layer": "L5_global_electric_circuit",
+    "secondary_layer": "L1_planetary_body",
     "active_layers": [
       "L2_surface_zone"
     ],
     "weak_layers": [
-      "L4_ionosphere",
       "L6_resonance_field",
+      "L5_global_electric_circuit",
       "L0_external_drivers",
       "L3_atmosphere"
     ]
   },
   "layers": {
     "L0_external_drivers": {
-      "score": 0.1987,
+      "score": 0.2179,
       "level": "ruhig",
       "confidence": 0.75,
       "dominant_component": "none",
@@ -59,26 +59,26 @@
         "solar_flux_high": false,
         "bz_strongly_southward": false,
         "bz_geoeffective": false,
-        "bz_orientation": "southward",
+        "bz_orientation": "weak_southward",
         "fast_solar_wind": null
       },
       "key_metrics": {
         "F10.7": 110.1,
-        "Kp": 1.0,
-        "IMF_Bz": -2.7
+        "Kp": 2.0,
+        "IMF_Bz": -0.9
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": -0.0044,
-      "delta_24h": 0.013,
+      "delta_6h": null,
+      "delta_24h": -0.0045,
       "trend": "stable",
-      "volatility": 0.0367,
+      "volatility": 0.0387,
       "holon_role": "driver",
       "holon_status": "measured",
       "evidence_status": "measured"
     },
     "L1_planetary_body": {
-      "score": 0.3621,
+      "score": 0.3634,
       "level": "moderat",
       "confidence": 1.0,
       "dominant_component": null,
@@ -89,22 +89,22 @@
         "lod_anomaly_high": false
       },
       "key_metrics": {
-        "seismic_events": 96,
+        "seismic_events": 97,
         "max_mag": 6.4,
         "LOD_anomaly": 0.4252
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": -0.0495,
-      "delta_24h": -0.0321,
+      "delta_6h": null,
+      "delta_24h": -0.0308,
       "trend": "stable",
-      "volatility": 0.0513,
+      "volatility": 0.0237,
       "holon_role": "driver",
       "holon_status": "measured",
       "evidence_status": "measured"
     },
     "L2_surface_zone": {
-      "score": 0.7417,
+      "score": 0.7298,
       "level": "aktiv",
       "confidence": 0.8,
       "dominant_component": "ENSO-Phase (Nino3.4)",
@@ -116,27 +116,27 @@
         "la_nina_developing": false,
         "sst_anomaly_high": null,
         "thunderstorm_trigger": true,
-        "bz_orientation": "southward"
+        "bz_orientation": "weak_southward"
       },
       "key_metrics": {
         "SST_anomaly": null,
         "ENSO_phase": "strong_el_nino",
-        "conv_pot": 0.749
+        "conv_pot": 0.754
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": 0.0071,
-      "delta_24h": -0.0114,
+      "delta_6h": null,
+      "delta_24h": 0.0039,
       "trend": "stable",
-      "volatility": 0.0113,
+      "volatility": 0.0115,
       "holon_role": "constraint",
       "holon_status": "measured",
       "evidence_status": "measured"
     },
     "L3_atmosphere": {
-      "score": 0.086,
+      "score": 0.1681,
       "level": "ruhig",
-      "confidence": 1.0,
+      "confidence": 0.83,
       "dominant_component": "Schumann-Anregungs-Potenzial",
       "flags": {
         "active_thunderstorms": false,
@@ -147,72 +147,72 @@
         "l2_thunder_confirmed": true
       },
       "key_metrics": {
-        "CAPE": 106.7,
+        "CAPE": 598.0,
         "thunder_pts": 0,
-        "storms_EONET": 3
+        "storms_EONET": 2
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": -0.0248,
-      "delta_24h": -0.0001,
+      "delta_6h": null,
+      "delta_24h": 0.0187,
       "trend": "stable",
-      "volatility": 0.0355,
+      "volatility": 0.0386,
       "holon_role": "response",
       "holon_status": "measured",
       "evidence_status": "measured"
     },
     "L4_ionosphere": {
-      "score": 0.2786,
-      "level": "ruhig",
+      "score": 0.3542,
+      "level": "moderat",
       "confidence": 1.0,
       "dominant_component": "X-Ray Absorption (D-Schicht)",
       "flags": {
         "geomagnetic_storm": false,
         "radio_blackout": false,
         "ionospheric_disturbed": false,
-        "cavity_elevated": false,
+        "cavity_elevated": true,
         "bz_southward_coupled": false,
         "iono_alerts_active": true
       },
       "key_metrics": {
-        "Kp": 1.0,
-        "cavity_h": 86.2,
+        "Kp": 2.0,
+        "cavity_h": 68.4,
         "xray_class": "B"
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": 0.0044,
-      "delta_24h": 0.0188,
+      "delta_6h": null,
+      "delta_24h": 0.023,
       "trend": "stable",
-      "volatility": 0.0407,
+      "volatility": 0.0263,
       "holon_role": "mediator",
       "holon_status": "measured",
       "evidence_status": "measured"
     },
     "L5_global_electric_circuit": {
-      "score": 0.4109,
-      "level": "moderat",
+      "score": 0.2325,
+      "level": "ruhig",
       "confidence": 1.0,
-      "dominant_component": "GEC-Potential-Abweichung",
+      "dominant_component": "Generator-Potenzial (aus L3)",
       "flags": {
         "gec_elevated": false,
-        "gec_suppressed": true,
+        "gec_suppressed": false,
         "generator_active": false,
         "iono_conductivity_high": false,
         "geomagnetic_storm": false,
         "bz_southward_coupled": false
       },
       "key_metrics": {
-        "V_iono": 212.6,
-        "delta_V_pct": -29.1,
-        "generator": 0.772
+        "V_iono": 293.5,
+        "delta_V_pct": -2.2,
+        "generator": 1.066
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": 0.056,
-      "delta_24h": 0.0662,
-      "trend": "rising",
-      "volatility": 0.0428,
+      "delta_6h": null,
+      "delta_24h": -0.0836,
+      "trend": "falling",
+      "volatility": 0.0493,
       "holon_role": "response",
       "holon_status": "derived_proxy",
       "evidence_status": "derived_proxy",
@@ -229,35 +229,35 @@
       "directly_observed": false
     },
     "L6_resonance_field": {
-      "score": 0.241,
+      "score": 0.292,
       "level": "ruhig",
       "confidence": 1.0,
-      "dominant_component": "Nicht-geom. Dominanz",
+      "dominant_component": "Anregungs-Staerke (Amplitude)",
       "flags": {
         "amplitude_elevated": false,
-        "amplitude_suppressed": true,
+        "amplitude_suppressed": false,
         "frequency_anomaly": false,
         "q_factor_degraded": false,
         "chimney_active": true,
         "non_geometric_dominant": true
       },
       "key_metrics": {
-        "SR1_Hz": 7.865,
-        "SR1_amp_pT": 0.7371,
-        "non_geom_ratio": 5.48
+        "SR1_Hz": 7.7888,
+        "SR1_amp_pT": 1.1099,
+        "non_geom_ratio": 3.18
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": -0.0297,
-      "delta_24h": 0.011,
+      "delta_6h": null,
+      "delta_24h": 0.0354,
       "trend": "stable",
-      "volatility": 0.0277,
+      "volatility": 0.028,
       "holon_role": "response",
       "holon_status": "proxy",
       "evidence_status": "proxy"
     },
     "L2p5_meso": {
-      "score": 0.6936,
+      "score": 0.94,
       "level": "aktiv",
       "confidence": 0.2,
       "dominant_component": "organisation(cloud_proxy)",
@@ -270,19 +270,19 @@
         "organised_but_capped": false
       },
       "key_metrics": {
-        "organisation": 1.0,
-        "cin_gate": 0.6936,
+        "organisation": 0.94,
+        "cin_gate": 1.0,
         "organisation_source": "cloud_proxy",
         "construct_status": "derived_proxy",
-        "CIN": 53.5,
-        "cloud_cover": 100.0
+        "CIN": 15.0,
+        "cloud_cover": 97.0
       },
       "available": true,
       "delta_1h": null,
-      "delta_6h": -0.0737,
-      "delta_24h": 0.1368,
+      "delta_6h": null,
+      "delta_24h": -0.06,
       "trend": "falling",
-      "volatility": 0.154,
+      "volatility": 0.1541,
       "holon_role": "mediator",
       "holon_status": "derived_proxy",
       "evidence_status": "derived_proxy"
@@ -290,41 +290,41 @@
   },
   "cavity_gate": {
     "active": false,
-    "score": 0.2598,
+    "score": 0.3231,
     "type": "inactive",
     "inputs": {
-      "L4_score": 0.2786,
-      "L6_score": 0.241,
-      "L4_to_L6_coupling": 0.287,
-      "resonance_model_operator": 0.4239
+      "L4_score": 0.3542,
+      "L6_score": 0.292,
+      "L4_to_L6_coupling": 0.422,
+      "resonance_model_operator": 0.434
     },
     "downstream_confirmation": {
-      "L3": 0.086,
-      "L5": 0.4109,
-      "L6": 0.241
+      "L3": 0.1681,
+      "L5": 0.2325,
+      "L6": 0.292
     },
-    "downstream_mean": 0.246,
+    "downstream_mean": 0.2309,
     "interpretation": "cavity ruhig — keine Verschiebung"
   },
   "diagnostic_features": {
-    "surface_atmosphere_gap": 0.6557,
-    "surface_to_resonance_gap": 0.5007,
-    "atmosphere_to_gec_gap": -0.3249,
+    "surface_atmosphere_gap": 0.5617,
+    "surface_to_resonance_gap": 0.4378,
+    "atmosphere_to_gec_gap": -0.0644,
     "external_pressure_low": true,
     "resonance_confirmed": false,
     "transition_state": true,
     "interpretation": "surface_prepared_but_atmosphere_not_activated"
   },
   "kp_context": {
-    "L0_Kp_used": 1.0,
-    "L4_Kp_current": 1.0,
+    "L0_Kp_used": 2.0,
+    "L4_Kp_current": 2.0,
     "note": "Different Kp windows/sources: L0 uses broader context (Layer-0-Score-Kp), L4 uses current 1-min ionospheric state."
   },
   "couplings": [
     {
       "from": "L0_external_drivers",
       "to": "L4_ionosphere",
-      "strength": 0.187,
+      "strength": 0.21,
       "lag_hours": 0,
       "confidence": 0.75,
       "mechanism": "Solarwind, F10.7, X-Ray ionisieren Ionosphäre",
@@ -334,9 +334,9 @@
     {
       "from": "L3_atmosphere",
       "to": "L5_global_electric_circuit",
-      "strength": 0.517,
+      "strength": 0.228,
       "lag_hours": 0,
-      "confidence": 1.0,
+      "confidence": 0.83,
       "mechanism": "Gewitter laden Ionosphäre (CAPE → V_iono)",
       "target_status": "derived_proxy",
       "confounded": true,
@@ -345,9 +345,9 @@
     {
       "from": "L3_atmosphere",
       "to": "L6_resonance_field",
-      "strength": 0.268,
+      "strength": 0.422,
       "lag_hours": 0,
-      "confidence": 1.0,
+      "confidence": 0.83,
       "mechanism": "Blitze regen Schumann-Resonanz an",
       "target_status": "proxy",
       "confounded": true
@@ -355,7 +355,7 @@
     {
       "from": "L4_ionosphere",
       "to": "L6_resonance_field",
-      "strength": 0.287,
+      "strength": 0.422,
       "lag_hours": 0,
       "confidence": 1.0,
       "mechanism": "Cavity-Höhe + Leitfähigkeit modulieren Frequenz und Q",
@@ -365,7 +365,7 @@
     {
       "from": "L5_global_electric_circuit",
       "to": "L6_resonance_field",
-      "strength": 0.746,
+      "strength": 0.137,
       "lag_hours": 0,
       "confidence": 1.0,
       "mechanism": "GEC ist die elektrische Architektur der Resonanz",
@@ -375,7 +375,7 @@
     {
       "from": "L0_external_drivers",
       "to": "L5_global_electric_circuit",
-      "strength": 0.149,
+      "strength": 0.18,
       "lag_hours": 0,
       "confidence": 0.75,
       "mechanism": "Kp moduliert ionosphärische Leitfähigkeit (GEC-Widerstand)",
@@ -385,7 +385,7 @@
     {
       "from": "L2_surface_zone",
       "to": "L3_atmosphere",
-      "strength": 0.55,
+      "strength": 0.578,
       "lag_hours": 1,
       "confidence": 0.8,
       "mechanism": "Oberflächenkonvektion → atmosphärische Gewitterbildung",
@@ -395,13 +395,13 @@
   ],
   "field_operators": {
     "thermal_operator": {
-      "score": 0.5581,
+      "score": 0.5534,
       "level": "moderat",
       "interpretation": "moderate thermische Vorbereitung vorhanden",
       "inputs": {
-        "L2_score": 0.742,
+        "L2_score": 0.73,
         "SST_anomaly_norm": 0.0,
-        "conv_potential": 0.749
+        "conv_potential": 0.754
       },
       "evidence": [
         "L2 Score erhöht",
@@ -419,19 +419,19 @@
       ]
     },
     "electric_operator": {
-      "score": 0.3928,
-      "level": "moderat",
-      "interpretation": "moderate elektrische Kopplung",
+      "score": 0.1749,
+      "level": "ruhig",
+      "interpretation": "GEC nahe Referenz, keine elektrische Aktivierung",
       "inputs": {
-        "L3_score": 0.086,
-        "L5_score": 0.411,
-        "delta_V_norm": 0.97
+        "L3_score": 0.168,
+        "L5_score": 0.233,
+        "delta_V_norm": 0.073
       },
       "evidence": [
-        "Ionosphärenspannung abweichend"
+        "kein elektrisches Signal"
       ],
       "primary_driver": "L5_global_electric_circuit",
-      "confidence": 1.0,
+      "confidence": 0.83,
       "status": "modell_basiert",
       "source_layers": [
         "L3_atmosphere",
@@ -444,12 +444,12 @@
       ]
     },
     "ionization_operator": {
-      "score": 0.2566,
+      "score": 0.2973,
       "level": "ruhig",
-      "interpretation": "ruhige Ionosphäre, minimaler Strahlungseffekt",
+      "interpretation": "moderate ionosphärische Modulation",
       "inputs": {
-        "L0_score": 0.199,
-        "L4_score": 0.279,
+        "L0_score": 0.218,
+        "L4_score": 0.354,
         "F107_norm": 0.308
       },
       "evidence": [
@@ -469,13 +469,13 @@
       ]
     },
     "geomagnetic_operator": {
-      "score": 0.1934,
+      "score": 0.2123,
       "level": "ruhig",
       "interpretation": "ruhige geomagnetische Bedingungen",
       "inputs": {
-        "Kp_norm": 0.111,
-        "Bz_norm": 0.135,
-        "L0_score": 0.199
+        "Kp_norm": 0.222,
+        "Bz_norm": 0.045,
+        "L0_score": 0.218
       },
       "evidence": [
         "keine geomagnetische Anregung"
@@ -496,13 +496,13 @@
       ]
     },
     "resonance_model_operator": {
-      "score": 0.4239,
+      "score": 0.434,
       "level": "moderat",
       "interpretation": "modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus",
       "inputs": {
-        "L4_score": 0.279,
-        "L5_score": 0.411,
-        "L6_score": 0.241,
+        "L4_score": 0.354,
+        "L5_score": 0.233,
+        "L6_score": 0.292,
         "non_geom_ratio": 1.0
       },
       "evidence": [
@@ -540,16 +540,16 @@
       ]
     },
     "cross_layer_activation_operator": {
-      "score": 0.3354,
+      "score": 0.2933,
       "level": "schwache_übergangsspannung",
       "interpretation": "schwache Übergangsspannung bei L2_to_L3",
       "inputs": {
-        "L2_to_L3": 0.6557,
+        "L2_to_L3": 0.5617,
         "L3_to_L5": 0,
-        "L4_to_L6": 0.0376
+        "L4_to_L6": 0.0622
       },
       "evidence": [
-        "L2→L3 Gap: 0.66 (Oberfläche vorbereitet, Atmosphäre nicht aktiviert)"
+        "L2→L3 Gap: 0.56 (Oberfläche vorbereitet, Atmosphäre nicht aktiviert)"
       ],
       "primary_gap": "L2_to_L3",
       "primary_driver": "L2_to_L3",
@@ -573,27 +573,27 @@
     }
   },
   "field_operator_vector": {
-    "thermal": 0.5581,
-    "electric": 0.3928,
-    "ionization": 0.2566,
-    "geomagnetic": 0.1934,
-    "resonance_model": 0.4239,
+    "thermal": 0.5534,
+    "electric": 0.1749,
+    "ionization": 0.2973,
+    "geomagnetic": 0.2123,
+    "resonance_model": 0.434,
     "tidal_gravity": null,
-    "cross_layer_activation": 0.3354
+    "cross_layer_activation": 0.2933
   },
   "baseline_tags": [
     "elevated_seismicity",
     "non_geometric_dominance"
   ],
   "signal_tags": [
-    "gec_suppressed",
+    "cavity_condition_shift",
     "low_global_activity",
     "preparation_without_activation",
     "surface_convection_trigger",
     "state_seasonal_transition_state"
   ],
   "event_tags": [
-    "gec_suppressed",
+    "cavity_condition_shift",
     "low_global_activity",
     "preparation_without_activation",
     "surface_convection_trigger",
@@ -613,7 +613,7 @@
     "cavity_gate_threshold": 0.35
   },
   "layer8_handoff": {
-    "state_summary": "System-State: seasonal_transition_state | Score 0.742 | Conf 70% | Dom: L2_surface_zone | Downstream: 0.246 | CavityGate: inactive | Signal-Tags: 5 | Baseline-Tags: 2 | History: 710 snapshots",
+    "state_summary": "System-State: seasonal_transition_state | Score 0.730 | Conf 70% | Dom: L2_surface_zone | Downstream: 0.231 | CavityGate: inactive | Signal-Tags: 5 | Baseline-Tags: 2 | History: 711 snapshots",
     "research_questions": [
       "Welche Signal-Tag-Kombinationen treten vor anomalous_resonance_state auf?",
       "Wie entwickelt sich cavity_gate_type über Zeit?",
