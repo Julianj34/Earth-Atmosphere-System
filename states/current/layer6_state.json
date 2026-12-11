@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T16:58:46.269398Z",
+  "timestamp": "2026-12-11T01:41:48.135852Z",
   "layer": 6,
   "name": "Resonanzfeld / Schumann-Resonanz",
   "measurement_status": "model_expected_not_observed",
@@ -10,20 +10,20 @@
     "Q_factor": null,
     "note": "Hier reale Messdaten eintragen wenn verfügbar (z.B. AURA, NASA/MEPAS)"
   },
-  "score": 0.292,
+  "score": 0.2917,
   "level": "ruhig",
   "confidence": 1.0,
   "score_basis": "5/5 dynamische Komponenten",
-  "dominant_component": "Anregungs-Staerke (Amplitude)",
+  "dominant_component": "Nicht-geom. Dominanz",
   "missing_components": [],
   "components": {
     "Anregungs-Staerke (Amplitude)": {
-      "score": 0.4691,
+      "score": 0.2596,
       "source": "derived_from_L3_L5",
       "dynamic": true
     },
     "Frequenz-Anomalie (SR-1)": {
-      "score": 0.206,
+      "score": 0.1375,
       "source": "derived_from_L4",
       "dynamic": true
     },
@@ -33,12 +33,12 @@
       "dynamic": true
     },
     "Chimney-Aktivitaet": {
-      "score": 0.3333,
+      "score": 0.0556,
       "source": "time_of_day",
       "dynamic": true
     },
     "Nicht-geom. Dominanz": {
-      "score": 0.3185,
+      "score": 0.8725,
       "source": "diagnostic",
       "dynamic": true
     }
@@ -97,42 +97,42 @@
   },
   "expected_modulated": {
     "SR_1": {
-      "freq_Hz": 7.7888,
-      "freq_shift_mHz": -41.2,
-      "amplitude_pT": 1.1099,
-      "amplitude_factor": 1.11,
+      "freq_Hz": 7.8575,
+      "freq_shift_mHz": 27.5,
+      "amplitude_pT": 0.8375,
+      "amplitude_factor": 0.837,
       "Q_factor": 4.322,
       "Q_factor_change": -4.0
     },
     "SR_2": {
-      "freq_Hz": 14.2726,
-      "freq_shift_mHz": -27.4,
-      "amplitude_pT": 0.4994,
-      "amplitude_factor": 1.11,
+      "freq_Hz": 14.3221,
+      "freq_shift_mHz": 22.1,
+      "amplitude_pT": 0.3769,
+      "amplitude_factor": 0.837,
       "Q_factor": 4.61,
       "Q_factor_change": -4.0
     },
     "SR_3": {
-      "freq_Hz": 20.7861,
-      "freq_shift_mHz": -13.9,
-      "amplitude_pT": 0.333,
-      "amplitude_factor": 1.11,
+      "freq_Hz": 20.8167,
+      "freq_shift_mHz": 16.7,
+      "amplitude_pT": 0.2512,
+      "amplitude_factor": 0.837,
       "Q_factor": 4.802,
       "Q_factor_change": -4.0
     },
     "SR_4": {
-      "freq_Hz": 27.2996,
-      "freq_shift_mHz": -0.4,
-      "amplitude_pT": 0.222,
-      "amplitude_factor": 1.11,
+      "freq_Hz": 27.3114,
+      "freq_shift_mHz": 11.4,
+      "amplitude_pT": 0.1675,
+      "amplitude_factor": 0.837,
       "Q_factor": 4.994,
       "Q_factor_change": -4.0
     },
     "SR_5": {
-      "freq_Hz": 33.74,
-      "freq_shift_mHz": -60.0,
-      "amplitude_pT": 0.1443,
-      "amplitude_factor": 1.11,
+      "freq_Hz": 33.835,
+      "freq_shift_mHz": 35.0,
+      "amplitude_pT": 0.1089,
+      "amplitude_factor": 0.837,
       "Q_factor": 5.186,
       "Q_factor_change": -4.0
     }
@@ -140,20 +140,20 @@
   "modulators": {
     "frequency_shifts_mHz": {
       "geometric_from_L4": {
-        "1": 18.84,
-        "2": 32.64,
-        "3": 46.15,
-        "4": 59.59
+        "1": -7.45,
+        "2": -12.91,
+        "3": -18.26,
+        "4": -23.57
       },
-      "day_night": -50,
-      "kp_effect": -10.0,
+      "day_night": 50,
+      "kp_effect": -15.0,
       "xray_effect": 0
     },
     "amplitude_factor": {
-      "total": 1.1099,
-      "gec_generator": 1.066,
-      "thunder_l3": 1.096,
-      "chimney_factor": 0.95
+      "total": 0.8375,
+      "gec_generator": 0.889,
+      "thunder_l3": 1.087,
+      "chimney_factor": 0.867
     },
     "q_factor_modulation": {
       "total": 0.9604,
@@ -162,35 +162,26 @@
     }
   },
   "diurnal_pattern": {
-    "utc_hour": 16,
-    "active_chimneys": [
-      {
-        "name": "Afrika",
-        "activity": 0.667
-      },
-      {
-        "name": "Amerika",
-        "activity": 0.333
-      }
-    ],
-    "global_activity": 1.0
+    "utc_hour": 1,
+    "active_chimneys": [],
+    "global_activity": 0.167
   },
   "dominant_physical_driver": "diurnal_chimney_distribution",
   "delta_analysis": {
-    "geometric_total_SR1_mHz": 18.84,
-    "non_geometric_total_SR1_mHz": 60.0,
-    "ratio_non_geom_to_geom": 3.18,
+    "geometric_total_SR1_mHz": 7.45,
+    "non_geometric_total_SR1_mHz": 65.0,
+    "ratio_non_geom_to_geom": 8.72,
     "interpretation": "non_geometric_dominant",
-    "non_geometric_dominance_level": "weak_confirmed",
-    "non_geometric_dominance_margin": 0.185,
+    "non_geometric_dominance_level": "strong_confirmed",
+    "non_geometric_dominance_margin": 5.725,
     "note": "Nicht-geometrische Faktoren (Tag/Nacht, Kp, X-Ray) verschieben die Resonanz deutlich staerker als die reine Cavity-Hoehe (Layer 4)."
   },
   "flags": {
     "amplitude_elevated": false,
-    "amplitude_suppressed": false,
+    "amplitude_suppressed": true,
     "frequency_anomaly": false,
     "q_factor_degraded": false,
-    "chimney_active": true,
+    "chimney_active": false,
     "non_geometric_dominant": true
   },
   "thresholds": {
@@ -220,35 +211,35 @@
     "note": "Score 0.30 ist untere Grenze moderat; Werte nahe Schwelle als ruhig_bis_moderat interpretieren"
   },
   "downstream_expectation": {
-    "layer7_engine": "L6-Score 0.292 (ruhig) – SR-1 7.79 Hz | Amp 1.11x | non_geom_dom=3.2x",
+    "layer7_engine": "L6-Score 0.292 (ruhig) – SR-1 7.86 Hz | Amp 0.84x | non_geom_dom=8.7x",
     "layer8_research": "Hypothese: Wenn reale Messungen nicht_geometrische_dominanz bestaetigen, sind aktuell vor allem Tag/Nacht-Struktur, Leitfaehigkeit/Daempfung und Quellenverteilung (Chimneys) fuehrend. Kp und Solarflares werden nur bei aktiver Stoerung relevant."
   },
   "layer_context": {
     "L0": {
-      "score": 0.2179,
+      "score": 0.277,
       "level": "ruhig"
     },
     "L1": {
-      "score": 0.3634,
+      "score": 0.4262,
       "level": "moderat"
     },
     "L2": {
-      "score": 0.7298,
+      "score": 0.7488,
       "level": "aktiv"
     },
     "L3": {
-      "score": 0.1681,
+      "score": 0.121,
       "level": "ruhig",
-      "thunder_score": 0.1919,
-      "CAPE_mean": 598.0,
+      "thunder_score": 0.1739,
+      "CAPE_mean": 344.0,
       "n_thunder": 0
     },
     "L4": {
-      "score": 0.3542,
+      "score": 0.3018,
       "level": "moderat",
-      "cavity_height_km": 68.4,
-      "cavity_delta_km": -11.6,
-      "day_night": "day",
+      "cavity_height_km": 84.6,
+      "cavity_delta_km": 4.6,
+      "day_night": "night",
       "cavity_delta_insight": {
         "type": "ideal_geometric_delta",
         "use_case": [
@@ -263,12 +254,12 @@
       }
     },
     "L5": {
-      "score": 0.2325,
-      "level": "ruhig",
-      "V_iono_kV": 293.5,
-      "delta_V_pct": -2.2,
-      "generator_strength": 1.066
+      "score": 0.3469,
+      "level": "moderat",
+      "V_iono_kV": 244.8,
+      "delta_V_pct": -18.4,
+      "generator_strength": 0.889
     }
   },
-  "state_summary": "Layer-6-Zustand: ruhig. SR-1 erwartet 7.789 Hz (Δ -41.2 mHz vs Referenz 7.83 Hz). Amplitude-Faktor 1.11 (normale Anregung). Q-Faktor SR-1 4.32 (-4.0%). Aktive Chimneys: ['Afrika', 'Amerika']. Nicht-geometrische Dominanz: 3.2x. Datenvollstaendigkeit: 100%."
+  "state_summary": "Layer-6-Zustand: ruhig. SR-1 erwartet 7.857 Hz (Δ +27.5 mHz vs Referenz 7.83 Hz). Amplitude-Faktor 0.84 (gedaempfte Anregung). Q-Faktor SR-1 4.32 (-4.0%). Aktive Chimneys: –. Nicht-geometrische Dominanz: 8.7x. Datenvollstaendigkeit: 100%."
 }
