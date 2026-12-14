@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-14T09:01:23.880741Z",
+  "timestamp": "2026-12-14T17:37:03.813757Z",
   "layer": 3,
   "name": "Atmosphaere / Wetter / Konvektion",
-  "score": 0.1368,
+  "score": 0.1908,
   "level": "ruhig",
-  "confidence": 0.8,
-  "score_basis": "4/5 dynamische Komponenten; 6/6 Atmosphärenpunkte",
+  "confidence": 0.83,
+  "score_basis": "5/5 dynamische Komponenten; 5/6 Atmosphärenpunkte",
   "dominant_component": "Schumann-Anregungs-Potenzial",
-  "missing_components": [
-    "Aktive Sturmereignisse (EONET)"
-  ],
+  "missing_components": [],
   "data_coverage": {
-    "open_meteo_points_loaded": 6,
+    "open_meteo_points_loaded": 5,
     "open_meteo_points_expected": 6,
-    "open_meteo_fraction": 1.0,
-    "open_meteo_errors": []
+    "open_meteo_fraction": 0.8333,
+    "open_meteo_errors": [
+      "Mitteleuropa: ConnectionError: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/gfs?latitude=48.0&longitude=11.0&current=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Ccloud_cover%2Cprecipitation%2Crain%2Cshowers%2Cweather_code&hourly=cape%2Cconvective_inhibition%2Clifted_index%2Ccloud_cover%2Cprecipitation_probability&forecast_hours=6&timezone=UTC (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)\"))"
+    ]
   },
   "components": {
     "Konvektions-Intensität (CAPE)": {
-      "score": 0.105,
+      "score": 0.1967,
       "source": "primary",
       "dynamic": true
     },
@@ -28,64 +28,54 @@
       "dynamic": true
     },
     "Gewitteraktivität": {
-      "score": 0.187,
+      "score": 0.3248,
       "source": "primary",
       "dynamic": true
     },
     "Schumann-Anregungs-Potenzial": {
-      "score": 0.2552,
+      "score": 0.3324,
       "source": "derived",
       "dynamic": true
     },
     "Aktive Sturmereignisse (EONET)": {
-      "score": null,
-      "source": "missing",
+      "score": 0.1,
+      "source": "primary",
       "dynamic": true
     }
   },
   "raw_values": {
-    "CAPE_mean_Jkg": 315.0,
-    "CIN_mean_Jkg": 26.3,
-    "CloudCover_mean_pct": 95.0,
-    "CloudCover_convective_mean_pct": 92.5,
+    "CAPE_mean_Jkg": 590.0,
+    "CIN_mean_Jkg": 16.4,
+    "CloudCover_mean_pct": 72.4,
+    "CloudCover_convective_mean_pct": 65.5,
     "CloudCover_convective_max_pct": 100.0,
-    "CloudCover_convland_mean_pct": 90.0,
+    "CloudCover_convland_mean_pct": 54.0,
     "CloudCover_convland_max_pct": 100.0,
-    "LI_mean_K": 7.68,
-    "thunder_points_WMO": 0,
-    "storm_events_EONET": 0,
-    "Kp_current": 1.0,
+    "LI_mean_K": 6.14,
+    "thunder_points_WMO": 1,
+    "storm_events_EONET": 3,
+    "Kp_current": 2.0,
     "xray_context": {
-      "flux": 4.306615153382154e-07,
+      "flux": 4.171357943505427e-07,
       "class": "B"
     },
     "kp_note": "geomagnetischer Kontext, kein Blitz-Proxy",
-    "schumann_potential": 0.2552,
+    "schumann_potential": 0.3324,
     "messpunkte": [
       {
-        "point": "Mitteleuropa",
-        "cape": 30.0,
-        "li": 12.0,
-        "thunderstorm": false,
-        "thunder_score": 0.154,
-        "cloud": 100.0,
-        "cin": 0.0,
-        "schumann_contribution": 0.046
-      },
-      {
         "point": "Tropen (Kongo)",
-        "cape": 1130.0,
-        "li": -4.5,
+        "cape": 420.0,
+        "li": -1.7,
         "thunderstorm": false,
-        "thunder_score": 0.482,
+        "thunder_score": 0.356,
         "cloud": 100.0,
-        "cin": 30.0,
-        "schumann_contribution": 0.45
+        "cin": 80.0,
+        "schumann_contribution": 0.332
       },
       {
         "point": "Arktis",
         "cape": 0.0,
-        "li": 22.2,
+        "li": 21.9,
         "thunderstorm": false,
         "thunder_score": 0.15,
         "cloud": 100.0,
@@ -94,38 +84,38 @@
       },
       {
         "point": "Pazifik (ITCZ)",
-        "cape": 590.0,
-        "li": -2.9,
+        "cape": 380.0,
+        "li": -1.8,
         "thunderstorm": false,
-        "thunder_score": 0.4,
+        "thunder_score": 0.351,
         "cloud": 100.0,
         "cin": 0.0,
-        "schumann_contribution": 0.367
+        "schumann_contribution": 0.322
       },
       {
         "point": "Amazonia",
-        "cape": 140.0,
-        "li": -1.0,
-        "thunderstorm": false,
-        "thunder_score": 0.312,
-        "cloud": 100.0,
-        "cin": 128.0,
-        "schumann_contribution": 0.286
+        "cape": 2150.0,
+        "li": -5.0,
+        "thunderstorm": true,
+        "thunder_score": 0.746,
+        "cloud": 60.0,
+        "cin": 2.0,
+        "schumann_contribution": 0.684
       },
       {
         "point": "Sahel",
         "cape": 0.0,
-        "li": 20.3,
+        "li": 17.3,
         "thunderstorm": false,
-        "thunder_score": 0.105,
-        "cloud": 70.0,
+        "thunder_score": 0.003,
+        "cloud": 2.0,
         "cin": 0.0,
-        "schumann_contribution": 0.082
+        "schumann_contribution": 0.002
       }
     ]
   },
   "flags": {
-    "active_thunderstorms": false,
+    "active_thunderstorms": true,
     "high_cape": false,
     "atmospheric_instability": false,
     "elevated_storm_activity": false,
@@ -133,26 +123,26 @@
     "l2_thunder_confirmed": true
   },
   "downstream_expectation": {
-    "layer4_ionosphere": "normaler troposphaerischer Einfluss auf Ionosphaere",
+    "layer4_ionosphere": "Gewittersäulen reichen bis Tropopause – TIE-Effekte und Sprites moeglich",
     "layer5_gec": "normaler GEC-Grundzustand",
     "schumann_resonance": "geringe Schumann-Anregung – ruhige Konvektion",
     "layer6_pattern": "ruhige Atmosphaere – keine starke Mustermodulation"
   },
   "layer0_context": {
-    "score": 0.1826,
+    "score": 0.2212,
     "level": "ruhig",
     "dominant_driver": "none"
   },
   "layer1_context": {
-    "score": 0.3258,
+    "score": 0.3765,
     "level": "moderat"
   },
   "layer2_context": {
-    "score": 0.7424,
+    "score": 0.7373,
     "level": "aktiv",
     "thunderstorm_trigger": true,
-    "conv_potential": 0.752,
+    "conv_potential": 0.749,
     "enso_phase": "strong_el_nino"
   },
-  "state_summary": "Layer-3-Zustand: ruhig. CAPE-Mittel 315 J/kg. LI-Mittel 7.7 K. 0 WMO-Gewitterpunkte, 0 NASA-Sturmereignisse. Schumann-Potenzial: 0.255. Datenvollstaendigkeit: 80%. L2-Eingang: aktiv (Conv=0.75, Thunder-Trigger=True)."
+  "state_summary": "Layer-3-Zustand: ruhig. CAPE-Mittel 590 J/kg. LI-Mittel 6.1 K. 1 WMO-Gewitterpunkte, 3 NASA-Sturmereignisse. Schumann-Potenzial: 0.332. Datenvollstaendigkeit: 83%. L2-Eingang: aktiv (Conv=0.75, Thunder-Trigger=True)."
 }
