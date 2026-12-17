@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-17T19:07:12.381208Z",
+  "timestamp": "2026-12-17T23:41:27.218532Z",
   "layer": 1,
   "name": "Geophysikalischer Grundzustand",
-  "score": 0.5591,
+  "score": 0.4864,
   "level": "moderat",
   "confidence": 1.0,
   "score_basis": "3/3 dynamische Komponenten verfuegbar",
@@ -10,7 +10,7 @@
   "missing_components": [],
   "components": {
     "Seismische Aktivität": {
-      "score": 0.7125,
+      "score": 0.7167,
       "source": "primary",
       "dynamic": true
     },
@@ -20,7 +20,7 @@
       "dynamic": true
     },
     "Magnetfeld-Variation (Kp)": {
-      "score": 0.5556,
+      "score": 0.3333,
       "source": "primary",
       "dynamic": true
     }
@@ -37,30 +37,30 @@
     "Schumann_Ref_Hz": 7.83
   },
   "raw_values": {
-    "seismic_events_7d": 114,
+    "seismic_events_7d": 115,
     "seismic_max_mag": 5.7,
     "seismic_M6plus": 0,
     "LOD_anomaly_ms": 1.2276,
     "LOD_source": "primary",
-    "Kp_index": 5.0
+    "Kp_index": 3.0
   },
   "flags": {
     "strong_earthquake": false,
     "elevated_seismicity": true,
-    "mag_field_disturbed": true,
+    "mag_field_disturbed": false,
     "lod_anomaly_high": false
   },
   "downstream_expectation": {
     "layer2_surface": "normal",
-    "layer4_ionosphere": "Ionosphaeren-Modifikation durch Kp moeglich",
+    "layer4_ionosphere": "normal",
     "layer5_gec": "Grundleitfaehigkeit stabil – 71% Ozeane (Randbedingung)",
-    "schumann_resonance": "erhoehte Magnetfeldvariation – schwache Modulation moeglich"
+    "schumann_resonance": "nur geringe indirekte Modulation moeglich (Kp < 5, kein starker Layer-1-Treiber)"
   },
   "layer0_context": {
-    "score": 0.3472,
-    "level": "moderat",
-    "dominant_driver": "geomagnetic",
+    "score": 0.2103,
+    "level": "ruhig",
+    "dominant_driver": "none",
     "confidence": 0.75
   },
-  "state_summary": "Layer-1-Zustand: moderat. Seismik: 114 Ereignisse M>=4.5 in 7 Tagen, staerkste M5.7. LOD-Anomalie: +1.228 ms [primary]. Magnetfeld-Variation Kp=5.0. Datenvollstaendigkeit: 100%. Layer-0-Modulator: moderat (Score 0.35)."
+  "state_summary": "Layer-1-Zustand: moderat. Seismik: 115 Ereignisse M>=4.5 in 7 Tagen, staerkste M5.7. LOD-Anomalie: +1.228 ms [primary]. Magnetfeld-Variation Kp=3.0. Datenvollstaendigkeit: 100%. Layer-0-Modulator: ruhig (Score 0.21)."
 }
