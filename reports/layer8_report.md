@@ -1,14 +1,14 @@
 # Layer 8 — Research Report
 
-**Run:** 2026-12-17T15:12:31.318009Z
-**Snapshots analysiert:** 736
-**Vollständige Tagespaare:** 95
+**Run:** 2026-12-17T19:09:04.089868Z
+**Snapshots analysiert:** 737
+**Vollständige Tagespaare:** 96
 
 ## System-State Häufigkeit
 
-- `seasonal_transition_state` — 713× (96.9%)
-- `geomagnetic_disturbance_state` — 8× (1.1%)
-- `cavity_condition_shift_state` — 7× (1.0%)
+- `seasonal_transition_state` — 713× (96.7%)
+- `geomagnetic_disturbance_state` — 9× (1.2%)
+- `cavity_condition_shift_state` — 7× (0.9%)
 - `anomalous_resonance_state` — 6× (0.8%)
 - `normal_background_state` — 2× (0.3%)
 
@@ -111,6 +111,7 @@
 | 2026-12-13 | 0.151 | 0.118 | -0.032 | seasonal_transition |
 | 2026-12-15 | 0.109 | 0.147 | +0.038 | seasonal_transition |
 | 2026-12-16 | 0.101 | 0.162 | +0.061 | seasonal_transition |
+| 2026-12-17 | 0.108 | 0.170 | +0.061 | geomagnetic_disturbance |
 
 **ΔL3-Schwelle (empirisch):** +0.049
 
@@ -124,25 +125,25 @@
 
 ## Field Operators
 
-Coverage: 718/736 Snapshots
+Coverage: 719/737 Snapshots
 
 ### Aktuelle Operator-Rangliste
 
-- **thermal**: 0.536 — moderate thermische Vorbereitung vorhanden
-- **resonance_model**: 0.427 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
+- **thermal**: 0.539 — moderate thermische Vorbereitung vorhanden
+- **resonance_model**: 0.469 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
+- **geomagnetic**: 0.371 — geomagnetischer Sturm aktiv: starke Space-Weather-Kopplung
+- **ionization**: 0.300 — Ionosphärenstörung: starker Strahlungseffekt auf Ausbreitung
 - **cross_layer_activation**: 0.274 — schwache Übergangsspannung bei L2_to_L3  ⚠️ confounded_circular
-- **ionization**: 0.253 — moderate ionosphärische Modulation
-- **electric**: 0.199 — GEC nahe Referenz, keine elektrische Aktivierung  ⚠️ confounded_circular
-- **geomagnetic**: 0.116 — ruhige geomagnetische Bedingungen
+- **electric**: 0.205 — GEC nahe Referenz, keine elektrische Aktivierung  ⚠️ confounded_circular
 
 ### Operator ↔ ΔL3 Korrelation
 
-- resonance_model: r = +0.359
-- thermal: r = -0.301
-- cross_layer_activation: r = -0.296  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
-- ionization: r = +0.237
-- geomagnetic: r = +0.073
-- electric: r = +0.007  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
+- resonance_model: r = +0.363
+- thermal: r = -0.288
+- cross_layer_activation: r = -0.287  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
+- ionization: r = +0.240
+- geomagnetic: r = +0.103
+- electric: r = -0.012  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
 
 ## Hypothesen
 
@@ -167,17 +168,17 @@ Coverage: 718/736 Snapshots
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+1: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+1 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.661 (n=717, Lag 1 Snapshots).
+- **Evidenz:** Pearson = -0.661 (n=718, Lag 1 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+2: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+2 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.640 (n=716, Lag 2 Snapshots).
+- **Evidenz:** Pearson = -0.640 (n=717, Lag 2 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+4: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+4 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.695 (n=714, Lag 4 Snapshots).
+- **Evidenz:** Pearson = -0.695 (n=715, Lag 4 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
