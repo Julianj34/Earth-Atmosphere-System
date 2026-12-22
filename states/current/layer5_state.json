@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-21T22:09:15.652247Z",
+  "timestamp": "2026-12-22T02:13:44.734181Z",
   "layer": 5,
   "name": "Global Electric Circuit",
-  "score": 0.3033,
+  "score": 0.4028,
   "level": "moderat",
   "confidence": 1.0,
   "score_basis": "5/5 dynamische Komponenten",
@@ -15,7 +15,7 @@
   "missing_components": [],
   "components": {
     "Generator-Potenzial (aus L3)": {
-      "score": 0.3624,
+      "score": 0.2988,
       "source": "derived_from_layer3",
       "dynamic": true,
       "note": "Potenzial aus CAPE/Instabilitaet; keine bestaetigte aktive Gewitterlage"
@@ -26,31 +26,31 @@
       "dynamic": true
     },
     "GEC-Potential-Abweichung": {
-      "score": 0.53,
+      "score": 0.86,
       "source": "derived",
       "dynamic": true
     },
     "Geomag. Stoerung (Kp)": {
-      "score": 0.1111,
+      "score": 0.2222,
       "source": "primary",
       "dynamic": true
     },
     "IMF Bz Kopplung": {
-      "score": 0.202,
+      "score": 0.3217,
       "source": "primary",
       "dynamic": true
     }
   },
   "gec_state": {
-    "V_ionosphere_kV": 252.2,
-    "I_total_A": 840.7,
-    "E_fair_weather_Vm": 109.3,
-    "J_fair_weather_pAm2": 1.832,
-    "generator_strength": 0.916,
+    "V_ionosphere_kV": 222.5,
+    "I_total_A": 741.5,
+    "E_fair_weather_Vm": 96.4,
+    "J_fair_weather_pAm2": 1.616,
+    "generator_strength": 0.808,
     "iono_cond_factor": 0.918,
     "kp_cond_mod": 1.0,
-    "delta_V_pct": -15.9,
-    "delta_I_pct": -15.9
+    "delta_V_pct": -25.8,
+    "delta_I_pct": -25.9
   },
   "gec_reference": {
     "V_iono_kV": 300.0,
@@ -63,23 +63,23 @@
     "tau_relax_min": 10.0
   },
   "coupling_matrix": {
-    "L3 → GEC\n(Gewitter/Generator)": 0.1649,
+    "L3 → GEC\n(Gewitter/Generator)": 0.1583,
     "L4 → GEC\n(Iono-Leitfähigkeit)": 0.264,
     "L1 → GEC\n(Boden-Leitfähigkeit)": 0.71,
-    "L0 → GEC\n(Solar/Kp-Modulator)": 0.1548,
-    "L2 → GEC\n(Oberfl.-Kopplung)": 0.7745
+    "L0 → GEC\n(Solar/Kp-Modulator)": 0.143,
+    "L2 → GEC\n(Oberfl.-Kopplung)": 0.7575
   },
   "raw_values": {
-    "Kp_current_1m": 1.0,
-    "Kp_used_for_score": 1.0,
+    "Kp_current_1m": 0.0,
+    "Kp_used_for_score": 2.0,
     "Kp_source": "primary",
     "Kp_max_24h": 2.0,
-    "IMF_Bz_nT": -2.07,
+    "IMF_Bz_nT": -6.26,
     "SW_speed_kms": null,
     "SW_density_cm3": null,
     "xray_class": "B",
     "F10.7_sfu": 110.13,
-    "CAPE_mean_Jkg": 402.0
+    "CAPE_mean_Jkg": 206.7
   },
   "thresholds": {
     "gec_elevated_pct": 15.0,
@@ -92,42 +92,42 @@
     "generator_active": false,
     "iono_conductivity_high": false,
     "geomagnetic_storm": false,
-    "bz_southward_coupled": false
+    "bz_southward_coupled": true
   },
   "downstream_expectation": {
     "layer6_schumann": "GEC-Potential erniedrigt – gedaempfte Schumann-Anregung",
     "schumann_amplitude": "gedaempfte Amplitude moeglich",
-    "layer7_engine": "GEC-Score 0.303 (moderat) – dominant: GEC-Potential-Abweichung"
+    "layer7_engine": "GEC-Score 0.403 (moderat) – dominant: GEC-Potential-Abweichung"
   },
   "layer_context": {
     "L0": {
-      "score": 0.1548,
+      "score": 0.143,
       "level": "ruhig"
     },
     "L1": {
-      "score": 0.4226,
+      "score": 0.4156,
       "level": "moderat",
       "ocean_conductivity": 3.2
     },
     "L2": {
-      "score": 0.7473,
+      "score": 0.7428,
       "level": "aktiv"
     },
     "L3": {
-      "score": 0.1164,
+      "score": 0.0945,
       "level": "ruhig",
-      "thunder_score": 0.1649,
-      "CAPE_mean": 402.0,
+      "thunder_score": 0.1583,
+      "CAPE_mean": 206.7,
       "thunder_trigger": false
     },
     "L4": {
-      "score": 0.272,
+      "score": 0.2778,
       "level": "ruhig",
-      "cavity_height_km": 86.2,
-      "ideal_cavity_mode1_Hz": 10.4499,
+      "cavity_height_km": 87.0,
+      "ideal_cavity_mode1_Hz": 10.4486,
       "real_SR1_reference_Hz": 7.83,
       "ioniz_score": 0.264
     }
   },
-  "state_summary": "Layer-5-Zustand: moderat. Generator-Staerke 0.92 (CAPE=402 J/kg). V_iono=252 kV (Δ -15.9% vs. Carnegie). I_total=841 A (Δ -15.9%). Kp_1m=1.0 (score_Kp=1.0). IMF Bz=-2.1 nT. Datenvollstaendigkeit: 100%."
+  "state_summary": "Layer-5-Zustand: moderat. Generator-Staerke 0.81 (CAPE=207 J/kg). V_iono=222 kV (Δ -25.8% vs. Carnegie). I_total=742 A (Δ -25.9%). Kp_1m=0.0 (score_Kp=2.0). IMF Bz=-6.3 nT. Datenvollstaendigkeit: 100%."
 }
