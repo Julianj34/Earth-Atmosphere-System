@@ -1,12 +1,12 @@
 # Layer 8 — Research Report
 
-**Run:** 2026-12-26T15:00:50.494643Z
-**Snapshots analysiert:** 770
+**Run:** 2026-12-26T18:58:46.898312Z
+**Snapshots analysiert:** 771
 **Vollständige Tagespaare:** 100
 
 ## System-State Häufigkeit
 
-- `seasonal_transition_state` — 744× (96.6%)
+- `seasonal_transition_state` — 745× (96.6%)
 - `geomagnetic_disturbance_state` — 11× (1.4%)
 - `cavity_condition_shift_state` — 7× (0.9%)
 - `anomalous_resonance_state` — 6× (0.8%)
@@ -121,7 +121,7 @@
 
 ## L2 ↔ L3 Beziehung
 
-- Pearson: **-0.596**
+- Pearson: **-0.597**
 - L2 Trend: +0.00033 / Snapshot
 - L3 Trend: -0.00012 / Snapshot
 - Gap-Trend: +0.00045 / Snapshot
@@ -129,16 +129,16 @@
 
 ## Field Operators
 
-Coverage: 752/770 Snapshots
+Coverage: 753/771 Snapshots
 
 ### Aktuelle Operator-Rangliste
 
-- **thermal**: 0.584 — moderate thermische Vorbereitung vorhanden
-- **resonance_model**: 0.423 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
-- **electric**: 0.358 — moderate elektrische Kopplung  ⚠️ confounded_circular
-- **cross_layer_activation**: 0.348 — schwache Übergangsspannung bei L2_to_L3  ⚠️ confounded_circular
-- **ionization**: 0.252 — moderate ionosphärische Modulation
-- **geomagnetic**: 0.110 — ruhige geomagnetische Bedingungen
+- **thermal**: 0.583 — moderate thermische Vorbereitung vorhanden
+- **resonance_model**: 0.424 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
+- **cross_layer_activation**: 0.358 — moderate Übergangsspannung bei L2_to_L3 — Vorbereitungsphase  ⚠️ confounded_circular
+- **electric**: 0.357 — moderate elektrische Kopplung  ⚠️ confounded_circular
+- **ionization**: 0.269 — moderate ionosphärische Modulation
+- **geomagnetic**: 0.153 — ruhige geomagnetische Bedingungen
 
 ### Operator ↔ ΔL3 Korrelation
 
@@ -160,7 +160,7 @@ Coverage: 752/770 Snapshots
 ### ❓ H3: Existiert ein L2→L3 Aktivierungsparadox (steigendes L2, fallendes L3)?  ✓ unabhängig (Backbone)
 
 - **Status:** open
-- **Evidenz:** Pearson L2 vs L3 = -0.596. L2 Trend +0.00033 (steigend). L3 Trend -0.00012. Gap wächst um +0.00045/Snapshot.
+- **Evidenz:** Pearson L2 vs L3 = -0.597. L2 Trend +0.00033 (steigend). L3 Trend -0.00012. Gap wächst um +0.00045/Snapshot.
 - **Nächster Schritt:** Verzögerte Korrelation L2(t) vs L3(t+24h, t+48h, t+7d) prüfen. Möglich: Sättigungseffekt oder fehlender Trigger (Windscherung, Kaltlufteinbruch) im L3-Modell.
 
 ### 🚫 H_combined: Ist combined_activation_score (ΔL3+L5+L6) besser als ΔL3 allein?
@@ -172,17 +172,17 @@ Coverage: 752/770 Snapshots
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+1: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+1 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.675 (n=751, Lag 1 Snapshots).
+- **Evidenz:** Pearson = -0.676 (n=752, Lag 1 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+2: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+2 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.653 (n=750, Lag 2 Snapshots).
+- **Evidenz:** Pearson = -0.654 (n=751, Lag 2 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+4: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+4 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.708 (n=748, Lag 4 Snapshots).
+- **Evidenz:** Pearson = -0.709 (n=749, Lag 4 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
