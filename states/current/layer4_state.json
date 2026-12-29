@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-29T09:44:23.039606Z",
+  "timestamp": "2026-12-29T16:39:23.039537Z",
   "layer": 4,
   "name": "Ionosphaere",
-  "score": 0.3072,
+  "score": 0.391,
   "level": "moderat",
   "confidence": 1.0,
   "score_basis": "5/5 dynamische Komponenten",
-  "dominant_component": "X-Ray Absorption (D-Schicht)",
+  "dominant_component": "Cavity-Hoehen-Abweichung",
   "missing_components": [],
   "components": {
     "Ionisierungsgrad (F10.7)": {
@@ -15,33 +15,33 @@
       "dynamic": true
     },
     "Stoerungsgrad (Kp)": {
-      "score": 0.111,
+      "score": 0.333,
       "source": "primary",
       "dynamic": true
     },
     "Cavity-Hoehen-Abweichung": {
-      "score": 0.54,
+      "score": 0.62,
       "source": "derived",
       "dynamic": true
     },
     "X-Ray Absorption (D-Schicht)": {
-      "score": 0.594,
+      "score": 0.559,
       "source": "primary",
       "dynamic": true
     },
     "IMF Bz Kopplung": {
-      "score": 0.027,
+      "score": 0.179,
       "source": "primary",
       "dynamic": true
     }
   },
   "raw_values": {
     "F10.7_sfu": 110.13,
-    "Kp_current": 1.0,
-    "Kp_max_24h": 4.0,
-    "xray_flux_Wm2": 9.36416540753271e-07,
+    "Kp_current": 3.0,
+    "Kp_max_24h": 3.0,
+    "xray_flux_Wm2": 6.209777438925812e-07,
     "xray_class": "B",
-    "IMF_Bz_nT": 4.04,
+    "IMF_Bz_nT": -1.26,
     "wwv_solar_flux": 105,
     "wwv_a_index": 6,
     "wwv_k_index": null,
@@ -50,16 +50,16 @@
     ]
   },
   "resonance_system": {
-    "cavity_height_km": 69.2,
+    "cavity_height_km": 67.6,
     "cavity_height_ref_km": 80.0,
-    "cavity_delta_km": -10.8,
+    "cavity_delta_km": -12.4,
     "day_night": "day",
     "d_layer_active": true,
     "schumann_frequencies_Hz": {
-      "SR_1": 10.4775,
-      "SR_2": 18.1475,
-      "SR_3": 25.6645,
-      "SR_4": 33.1327
+      "SR_1": 10.4801,
+      "SR_2": 18.152,
+      "SR_3": 25.6708,
+      "SR_4": 33.1409
     },
     "schumann_ref_Hz": {
       "SR_1": 10.4599,
@@ -80,17 +80,17 @@
       "layer7_feature": "non_geometric_dominance = observed_delta_mHz >> geometric_delta_mHz"
     },
     "schumann_delta_mHz": {
-      "SR_1": 17.54,
-      "SR_2": 30.38,
-      "SR_3": 42.97,
-      "SR_4": 55.47
+      "SR_1": 20.14,
+      "SR_2": 34.89,
+      "SR_3": 49.34,
+      "SR_4": 63.7
     },
-    "propagation_conditions": "normal"
+    "propagation_conditions": "unsettled"
   },
   "flags": {
     "geomagnetic_storm": false,
     "radio_blackout": false,
-    "ionospheric_disturbed": false,
+    "ionospheric_disturbed": true,
     "cavity_elevated": true,
     "bz_southward_coupled": false,
     "iono_alerts_active": true
@@ -102,28 +102,28 @@
   },
   "layer_context": {
     "L0": {
-      "score": 0.125,
+      "score": 0.231,
       "level": "ruhig",
       "dominant_driver": "none"
     },
     "L1": {
-      "score": 0.3875,
+      "score": 0.463,
       "level": "moderat"
     },
     "L2": {
-      "score": 0.7694,
+      "score": 0.774,
       "level": "aktiv",
       "enso_phase": "strong_el_nino"
     },
     "L3": {
-      "score": 0.1405,
+      "score": 0.1787,
       "level": "ruhig",
-      "schumann_potential": 0.2676,
+      "schumann_potential": 0.3002,
       "xray_context": {
-        "flux": 9.36416540753271e-07,
+        "flux": 6.209777438925812e-07,
         "class": "B"
       }
     }
   },
-  "state_summary": "Layer-4-Zustand: moderat. F10.7=110 sfu. Kp=1.0 (max 24h: 4.0). X-Ray B-Klasse. IMF Bz=+4.0 nT. Cavity-Hoehe 69.2 km (Ref 80 km, Δ -10.8 km). SR-1=10.477 Hz (Δ +17.5 mHz). Propagation: normal. Datenvollstaendigkeit: 100%."
+  "state_summary": "Layer-4-Zustand: moderat. F10.7=110 sfu. Kp=3.0 (max 24h: 3.0). X-Ray B-Klasse. IMF Bz=-1.3 nT. Cavity-Hoehe 67.6 km (Ref 80 km, Δ -12.4 km). SR-1=10.480 Hz (Δ +20.1 mHz). Propagation: unsettled. Datenvollstaendigkeit: 100%."
 }
