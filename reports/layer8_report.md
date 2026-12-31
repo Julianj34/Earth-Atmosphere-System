@@ -1,12 +1,12 @@
 # Layer 8 — Research Report
 
-**Run:** 2026-12-31T16:32:05.777471Z
-**Snapshots analysiert:** 790
-**Vollständige Tagespaare:** 104
+**Run:** 2026-12-31T20:59:44.927217Z
+**Snapshots analysiert:** 791
+**Vollständige Tagespaare:** 105
 
 ## System-State Häufigkeit
 
-- `seasonal_transition_state` — 764× (96.7%)
+- `seasonal_transition_state` — 765× (96.7%)
 - `geomagnetic_disturbance_state` — 11× (1.4%)
 - `cavity_condition_shift_state` — 7× (0.9%)
 - `anomalous_resonance_state` — 6× (0.8%)
@@ -120,12 +120,13 @@
 | 2026-12-28 | 0.108 | 0.144 | +0.036 | seasonal_transition |
 | 2026-12-29 | 0.096 | 0.131 | +0.035 | seasonal_transition |
 | 2026-12-30 | 0.103 | 0.119 | +0.016 | seasonal_transition |
+| 2026-12-31 | 0.092 | 0.102 | +0.010 | seasonal_transition |
 
 **ΔL3-Schwelle (empirisch):** +0.049
 
 ## L2 ↔ L3 Beziehung
 
-- Pearson: **-0.606**
+- Pearson: **-0.607**
 - L2 Trend: +0.00033 / Snapshot
 - L3 Trend: -0.00012 / Snapshot
 - Gap-Trend: +0.00045 / Snapshot
@@ -133,24 +134,24 @@
 
 ## Field Operators
 
-Coverage: 772/790 Snapshots
+Coverage: 773/791 Snapshots
 
 ### Aktuelle Operator-Rangliste
 
-- **thermal**: 0.572 — moderate thermische Vorbereitung vorhanden
-- **resonance_model**: 0.483 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
-- **ionization**: 0.336 — Ionosphärenstörung: starker Strahlungseffekt auf Ausbreitung
-- **electric**: 0.310 — moderate elektrische Kopplung  ⚠️ confounded_circular
-- **cross_layer_activation**: 0.309 — schwache Übergangsspannung bei L2_to_L3  ⚠️ confounded_circular
-- **geomagnetic**: 0.267 — ruhige geomagnetische Bedingungen
+- **thermal**: 0.575 — moderate thermische Vorbereitung vorhanden
+- **resonance_model**: 0.480 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
+- **cross_layer_activation**: 0.333 — schwache Übergangsspannung bei L2_to_L3  ⚠️ confounded_circular
+- **electric**: 0.323 — moderate elektrische Kopplung  ⚠️ confounded_circular
+- **ionization**: 0.297 — Ionosphärenstörung: starker Strahlungseffekt auf Ausbreitung
+- **geomagnetic**: 0.281 — ruhige geomagnetische Bedingungen
 
 ### Operator ↔ ΔL3 Korrelation
 
-- resonance_model: r = +0.357
-- cross_layer_activation: r = -0.276  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
-- thermal: r = -0.271
-- ionization: r = +0.236
-- geomagnetic: r = +0.100
+- resonance_model: r = +0.353
+- cross_layer_activation: r = -0.277  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
+- thermal: r = -0.272
+- ionization: r = +0.235
+- geomagnetic: r = +0.097
 - electric: r = -0.021  ⚠️ **confounded_circular** — Operator enthält L3, kein unabhängiger Prädiktor
 
 ## Hypothesen
@@ -164,7 +165,7 @@ Coverage: 772/790 Snapshots
 ### ❓ H3: Existiert ein L2→L3 Aktivierungsparadox (steigendes L2, fallendes L3)?  ✓ unabhängig (Backbone)
 
 - **Status:** open
-- **Evidenz:** Pearson L2 vs L3 = -0.606. L2 Trend +0.00033 (steigend). L3 Trend -0.00012. Gap wächst um +0.00045/Snapshot.
+- **Evidenz:** Pearson L2 vs L3 = -0.607. L2 Trend +0.00033 (steigend). L3 Trend -0.00012. Gap wächst um +0.00045/Snapshot.
 - **Nächster Schritt:** Verzögerte Korrelation L2(t) vs L3(t+24h, t+48h, t+7d) prüfen. Möglich: Sättigungseffekt oder fehlender Trigger (Windscherung, Kaltlufteinbruch) im L3-Modell.
 
 ### 🚫 H_combined: Ist combined_activation_score (ΔL3+L5+L6) besser als ΔL3 allein?
@@ -176,17 +177,17 @@ Coverage: 772/790 Snapshots
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+1: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+1 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.682 (n=771, Lag 1 Snapshots).
+- **Evidenz:** Pearson = -0.682 (n=772, Lag 1 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+2: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+2 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.658 (n=770, Lag 2 Snapshots).
+- **Evidenz:** Pearson = -0.659 (n=771, Lag 2 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+4: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+4 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.715 (n=768, Lag 4 Snapshots).
+- **Evidenz:** Pearson = -0.715 (n=769, Lag 4 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
