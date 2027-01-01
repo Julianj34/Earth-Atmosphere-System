@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-01T16:49:09.772558Z",
+  "timestamp": "2027-01-01T21:23:32.107919Z",
   "layer": 2,
   "name": "Oberfläche & Biosphärennahe Kontaktzone",
-  "score": 0.7342,
+  "score": 0.7519,
   "level": "aktiv",
   "confidence": 0.8,
   "score_basis": "4/5 dynamische Komponenten",
@@ -12,7 +12,7 @@
   ],
   "components": {
     "Konvektions-Potential": {
-      "score": 0.7402,
+      "score": 0.7615,
       "source": "primary",
       "dynamic": true
     },
@@ -27,12 +27,12 @@
       "dynamic": true
     },
     "Elektr. Bodenkopplung": {
-      "score": 0.7236,
+      "score": 0.7538,
       "source": "primary",
       "dynamic": true
     },
     "Bodenfeuchte (global)": {
-      "score": 0.4732,
+      "score": 0.4923,
       "source": "primary",
       "dynamic": true
     }
@@ -51,43 +51,50 @@
       "note": "phase_forecast nicht im Score verwendet",
       "source": "cpc_weekly"
     },
-    "conv_potential_mean": 0.74,
-    "elec_coupling_mean": 0.724,
+    "conv_potential_mean": 0.761,
+    "elec_coupling_mean": 0.754,
     "surface_points": [
       {
         "point": "Mitteleuropa",
-        "temp_2m": 4.7,
-        "rh": 44,
-        "conv": 0.71,
-        "elec": 0.771
+        "temp_2m": 2.6,
+        "rh": 87,
+        "conv": 0.845,
+        "elec": 1.0
       },
       {
         "point": "Tropen (Kongo)",
-        "temp_2m": 28.1,
-        "rh": 59,
-        "conv": 0.872,
-        "elec": 0.702
+        "temp_2m": 23.8,
+        "rh": 77,
+        "conv": 0.914,
+        "elec": 0.794
       },
       {
         "point": "Arktis",
-        "temp_2m": -24.1,
-        "rh": 69,
-        "conv": 0.636,
-        "elec": 0.664
+        "temp_2m": -20.1,
+        "rh": 84,
+        "conv": 0.7,
+        "elec": 0.714
       },
       {
         "point": "Pazifik (ITCZ)",
-        "temp_2m": 27.7,
-        "rh": 82,
-        "conv": 0.483,
-        "elec": 0.519
+        "temp_2m": 27.8,
+        "rh": 81,
+        "conv": 0.485,
+        "elec": 0.52
       },
       {
         "point": "Amazonia",
-        "temp_2m": 31.4,
-        "rh": 64,
+        "temp_2m": 28.5,
+        "rh": 89,
         "conv": 1.0,
-        "elec": 0.962
+        "elec": 1.0
+      },
+      {
+        "point": "Sahel",
+        "temp_2m": 22.8,
+        "rh": 18,
+        "conv": 0.625,
+        "elec": 0.495
       }
     ]
   },
@@ -99,7 +106,7 @@
     "la_nina_developing": false,
     "sst_anomaly_high": null,
     "thunderstorm_trigger": true,
-    "bz_orientation": "northward"
+    "bz_orientation": "southward"
   },
   "downstream_expectation": {
     "layer3_weather": "erhoehtes Gewitterpotential – Konvektion und E-Kopplung aktiv",
@@ -108,14 +115,14 @@
     "layer4_ionosphere": "ENSO-modulierte Konvektion beeinflusst troposphaerische Wellenausbreitung"
   },
   "layer0_context": {
-    "score": 0.2184,
+    "score": 0.202,
     "level": "ruhig",
     "dominant_driver": "none"
   },
   "layer1_context": {
-    "score": 0.5403,
+    "score": 0.4501,
     "level": "moderat",
     "seismic_elevated": true
   },
-  "state_summary": "Layer-2-Zustand: aktiv. SST nicht verfuegbar. ENSO: strong_el_nino / el_nino_active (weekly Nino3.4=+3.60, ONI=+2.73; Forecast nicht im Score). Konvektions-Potential: 0.74. Datenvollstaendigkeit: 80%. L1-Eingang: moderat (Score 0.540)."
+  "state_summary": "Layer-2-Zustand: aktiv. SST nicht verfuegbar. ENSO: strong_el_nino / el_nino_active (weekly Nino3.4=+3.60, ONI=+2.73; Forecast nicht im Score). Konvektions-Potential: 0.76. Datenvollstaendigkeit: 80%. L1-Eingang: moderat (Score 0.450)."
 }
