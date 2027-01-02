@@ -1,12 +1,12 @@
 # Layer 8 — Research Report
 
-**Run:** 2027-01-02T01:20:16.311603Z
-**Snapshots analysiert:** 796
+**Run:** 2027-01-02T09:17:45.865118Z
+**Snapshots analysiert:** 797
 **Vollständige Tagespaare:** 106
 
 ## System-State Häufigkeit
 
-- `seasonal_transition_state` — 770× (96.7%)
+- `seasonal_transition_state` — 771× (96.7%)
 - `geomagnetic_disturbance_state` — 11× (1.4%)
 - `cavity_condition_shift_state` — 7× (0.9%)
 - `anomalous_resonance_state` — 6× (0.8%)
@@ -129,22 +129,22 @@
 
 - Pearson: **-0.611**
 - L2 Trend: +0.00032 / Snapshot
-- L3 Trend: -0.00012 / Snapshot
+- L3 Trend: -0.00013 / Snapshot
 - Gap-Trend: +0.00045 / Snapshot
 - NEGATIVE Korrelation: L2 (Wochen-Trend) und L3 (Tagesrhythmus) leben auf verschiedenen Zeitskalen.
 
 ## Field Operators
 
-Coverage: 778/796 Snapshots
+Coverage: 779/797 Snapshots
 
 ### Aktuelle Operator-Rangliste
 
-- **thermal**: 0.552 — moderate thermische Vorbereitung vorhanden
-- **resonance_model**: 0.445 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
-- **electric**: 0.390 — moderate elektrische Kopplung  ⚠️ confounded_circular
-- **cross_layer_activation**: 0.346 — schwache Übergangsspannung bei L2_to_L3  ⚠️ confounded_circular
-- **geomagnetic**: 0.289 — ruhige geomagnetische Bedingungen
-- **ionization**: 0.288 — Ionosphärenstörung: starker Strahlungseffekt auf Ausbreitung
+- **thermal**: 0.541 — moderate thermische Vorbereitung vorhanden
+- **resonance_model**: 0.424 — modellierter nicht-geometrischer Anteil über Cavity-Geometrie hinaus
+- **electric**: 0.369 — moderate elektrische Kopplung  ⚠️ confounded_circular
+- **cross_layer_activation**: 0.318 — schwache Übergangsspannung bei L2_to_L3  ⚠️ confounded_circular
+- **ionization**: 0.231 — moderate ionosphärische Modulation
+- **geomagnetic**: 0.113 — ruhige geomagnetische Bedingungen
 
 ### Operator ↔ ΔL3 Korrelation
 
@@ -166,7 +166,7 @@ Coverage: 778/796 Snapshots
 ### ❓ H3: Existiert ein L2→L3 Aktivierungsparadox (steigendes L2, fallendes L3)?  ✓ unabhängig (Backbone)
 
 - **Status:** open
-- **Evidenz:** Pearson L2 vs L3 = -0.611. L2 Trend +0.00032 (steigend). L3 Trend -0.00012. Gap wächst um +0.00045/Snapshot.
+- **Evidenz:** Pearson L2 vs L3 = -0.611. L2 Trend +0.00032 (steigend). L3 Trend -0.00013. Gap wächst um +0.00045/Snapshot.
 - **Nächster Schritt:** Verzögerte Korrelation L2(t) vs L3(t+24h, t+48h, t+7d) prüfen. Möglich: Sättigungseffekt oder fehlender Trigger (Windscherung, Kaltlufteinbruch) im L3-Modell.
 
 ### 🚫 H_combined: Ist combined_activation_score (ΔL3+L5+L6) besser als ΔL3 allein?
@@ -178,23 +178,23 @@ Coverage: 778/796 Snapshots
 ### ❓ H_leadlag_thermal_t__L3_atmosphere_t+4: Sagt thermal_t den Wert L3_atmosphere_t+4 voraus?  ✓ unabhängig (Backbone)
 
 - **Status:** open
-- **Evidenz:** Pearson = -0.604 (n=774, Lag 4 Snapshots).
+- **Evidenz:** Pearson = -0.605 (n=775, Lag 4 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+1: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+1 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.686 (n=777, Lag 1 Snapshots).
+- **Evidenz:** Pearson = -0.687 (n=778, Lag 1 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+2: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+2 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.663 (n=776, Lag 2 Snapshots).
+- **Evidenz:** Pearson = -0.664 (n=777, Lag 2 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
 
 ### 🚫 H_leadlag_cross_layer_activation_t__L3_atmosphere_t+4: Sagt cross_layer_activation_t den Wert L3_atmosphere_t+4 voraus?
 
 - **Status:** confound_blocked (confounded_circular) — nicht promotbar, nur exploratorisch
-- **Evidenz:** Pearson = -0.719 (n=774, Lag 4 Snapshots).
+- **Evidenz:** Pearson = -0.720 (n=775, Lag 4 Snapshots).
 - **Nächster Schritt:** Bestätigung mit mehr Snapshots; Schwelle für Vorhersage definieren.
